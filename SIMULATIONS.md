@@ -15,7 +15,7 @@ The CLI uses **percent**. The value 0.3 means a physical error probability of 0.
 
 For a statistically independent memory or S/CNOT replicate pass `--seed` with a fresh positive 32-bit integer. Keep the emitted settings and batches. With no override the runner is deterministic. To sample the reported arm sizes, omit `--shots` and append `--full`. This may take billions of samples per setting. A short test is only a software check.
 
-* Memory covers T = 4 through 16 at d = 5, 7, 9 for 0.3, 0.4, 0.5%. At 0.20 and 0.25% it covers the same durations at d = 5, 7 and T = 8, 12, 16 at d = 9. The `series=primary` rows select the main schedule. Historical schedule variants are separate in the CSV.
+* Memory covers T = 4 through 16 at d = 5, 7, 9 for 0.3, 0.4, 0.5%. At 0.20 and 0.25% it covers the same durations at d = 5, 7 and T = 8, 12, 16 at d = 9. The `series=primary` rows select the main schedule. Tables S6 and S9 also use the separate T = 16, d = 7, 0.3% allocation marked `Prior`.
 * Frozen memory inputs are in `experiments/memory/`, `data/low_noise_d5_plans.json` and the three low-noise study JSON files. Run `python experiments/memory/rebuild_d5.py` to independently regenerate the 26 low-noise d = 5 schedules and check their costs, checks and peaks.
 * S and CX cover T = 5 and 9 at each of the three main rates and distances. Plans are in `experiments/clifford/plans/`. The H plans there preserve the original catalog for validation. Use the dedicated H runner below for the reported results.
 
@@ -94,12 +94,11 @@ A production block contains 25,000 shots. Some saved checkpoints aggregate four 
 
 ```sh
 python simulate.py memory --layers 4 --distance 5 --p 0.3 --shots 25000
-python simulate.py memory --layers 8 --distance 9 --p 0.3 --variant Base --shots 25000
-python simulate.py memory --layers 12 --distance 7 --p 0.3 --variant Prior --shots 25000
+python simulate.py memory --layers 16 --distance 7 --p 0.3 --variant Prior --shots 25000
 python simulate.py memory --layers 6 --distance 7 --p 0.4 --start-block 40 --shots 25000
 ```
 
-The first command gives two X failures and six Z failures in the standard arm. The last command starts at the first extension of a reused standard arm. The original records for both six-layer extensions are in `tests/replay/depth_extensions.jsonl`. `Prior` applies to T = 8 at d = 7 or 9 and T = 12 or 16 at d = 7. `Base` applies to T = 8 at d = 9. All five variants use 0.3%.
+The first command gives two X failures and six Z failures in the standard arm. The last command starts at the first extension of a reused standard arm. The original records for both six-layer extensions are in `tests/replay/depth_extensions.jsonl`. The second command reproduces the alternative allocation in Sec. IX B.
 
 For an exact comparison keep the original block size, seeds, draw order, policies and pinned numerical libraries. A shortened final block changes the random draws. Use `--seed` for an independent experiment. The S/CNOT confirmation runner defaults to master seed 1467226073 and draws five 5,000-shot slices per block. The H, gap and circuit campaigns carry their own frozen inputs. Results can depend on the CPU instruction set and compiled libraries. Wall-clock times vary by host.
 

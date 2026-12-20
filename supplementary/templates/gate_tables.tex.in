@@ -360,8 +360,4 @@ Gate & Distance & Test & Failures & Endpoint\\\midrule
 @@S31@@
 \bottomrule\end{tabular*}\par\endgroup
 
-\par\medskip\noindent\textbf{Independent Hadamard confirmation.}
-The $5\to7$ Hadamard entries above use 320 million fresh draws per arm. In the initial 33.925 million draws per arm,
-the HPS and standard failure counts were $11{,}476/8{,}393$ for $X\to Z$ and $2{,}392/5{,}674$ for $Z\to X$.
-The numbers of draws failing both tests were 3 and 4 in the initial sample and 29 and 49 in the confirmation. The initial reduction
-in the mean LER was $1.41\%$ with interval $[-0.92,3.70]\%$. The two samples remain separate.
+\par\medskip\noindent For $H$ at $5\to7$, $T=5$ and $p=0.3\%$, both observables fail on 29 of the 320 million HPS draws and 49 of the 320 million standard draws.

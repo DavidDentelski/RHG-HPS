@@ -57,20 +57,12 @@ $T$ & Distance & Checks & Draws & Preparations & Used & Peak & \multicolumn{2}{c
 @@S7@@
 @@S7@@
 \bottomrule\end{tabular*}\par\endgroup
-\par\bigskip\noindent\textbf{Sampling at both rates.}
-We retained the rule of Appendix~B and recalibrated its tests at each physical rate.
-We drew fresh samples for both arms, first at $5\to7$, then at $7\to9$ and finally at $9\to11$.
-The three durations at $9\to11$ correspond to two, three and four complete four-layer segments.
-We chose these durations after the smaller-distance studies and repeated them at
-\hyperlink{low-noise-25}{$0.25\%$} after examining the $0.20\%$ results.
+\par\bigskip\noindent\textbf{Distance comparisons.}
+We recalibrate the tests in Appendix~B at each physical error rate and sample the two arms independently.
+At both rates we compare $5\to7$ and $7\to9$ at every duration from 4 to 16 layers.
+For $9\to11$ we use $T=8,12,16$, corresponding to two, three and four complete segments.
+This gives 26 comparisons between the first two distance pairs and six between the last two, each at fixed $p$ and $T$.
 
-\par\medskip\noindent\hypertarget{low-share}{}\textbf{Weighted share of tested checks.}
-For each of the 58 settings, give each check the probability that a single event there, with all other
-checks silent, would cause a retry under the acceptance criterion in Appendix~B. An untested check has weight zero.
-Divide the sum by $(T-1)d(d-1)$, counting $d(d-1)$ positions per layer and each end layer
-with half weight. At $T=8$, $p=0.20\%$ and $d=7$, 133 checks have unit weight and 11 have weight $0.14305$.
-At $d=9$, 194 have unit weight and 15 have weight $0.82729$. We use the unrounded
-weights to compute $v$. For $d$ uniformly sampled positions, $dv$ is their expected total weight.
 \clearpage\hypertarget{low-noise-25}{}
 \section*{Table S8. Memory at 0.25\% physical error rate}
 Each row compares HPS at $d$ with the standard memory at $d+2$.
@@ -138,12 +130,7 @@ and rounding up to a multiple of 25,000 draws. Together with the \hyperlink{low-
 measurements, the 58 comparisons use 8,631,875,000 draws per arm.
 Both tables retain all intervals, including those wider than the primary precision target.
 
-\par\medskip\noindent\hypertarget{low-crossover}{}\textbf{Crossover at $5\to7$.}
-For each duration we linearly interpolated the estimated reduction $R$ as a function of $p$
-between the two adjacent rates bracketing zero among $0.20\%$, $0.25\%$ and $0.30\%$.
-The thirteen estimates range from $0.226\%$ to $0.288\%$, with median $0.261\%$.
-This range describes variation across durations. The simulations at $9\to11$ do not
-bracket a crossover at any of the three durations tested.
+
 
 \clearpage
 \hypertarget{memory-basis}{}
@@ -209,11 +196,7 @@ $T$ & Distance & $n$ & $x$ & $z$ & $b$ & $n$ & $x$ & $z$ & $b$\\
 @@S9@@
 @@S9@@
 \midrule
-\multicolumn{10}{l}{\itshape Alternative schedules in Table S6, using the same standard draws as the primary schedules}\\
-@@S9@@
-@@S9@@
-@@S9@@
-@@S9@@
+\multicolumn{10}{l}{\itshape Alternative allocation in Table S6}\\
 @@S9@@
 \bottomrule\end{tabular*}\par\endgroup
 

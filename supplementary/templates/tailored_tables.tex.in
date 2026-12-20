@@ -1,8 +1,8 @@
 \clearpage
 \hypertarget{six-record}{}\section*{Observable-specific Clifford tests}
-\noindent The six follow-up comparisons in Appendix~D use $p=0.3\%$ and fresh draws for every arm. The Hadamard tests measure $X\to Z$ and the phase test measures $X\to Y$. Both nine-layer tests fix the first segment. The four columns refer to the standard implementation ($A$), original HPS ($O$), ordinary HPS on the same assembly as the targeted policy ($B$), and targeted HPS ($C$).
+\noindent The six comparisons in Appendix~D use $p=0.3\%$. The Hadamard tests measure $X\to Z$ and the phase test measures $X\to Y$. Both nine-layer tests fix the first segment. The four columns refer to the standard implementation ($A$), original HPS ($O$), ordinary HPS on the same assembly as the targeted policy ($B$), and targeted HPS ($C$).
 \par\bigskip\noindent\textbf{Table S32. Failures and joint failure counts}\par\smallskip
-\noindent Draws are in millions per arm. The last two columns count joint failures on the same draw. The standard sample is independent. Across the six cases, each policy uses 867,175,000 draws. All samples are separate from the gate tables and exclude the pilot.
+\noindent Draws are in millions per arm. The last two columns count joint failures on the same draw. Policies $O$, $B$ and $C$ share noise draws. The standard sample is independent. Each policy uses 867,175,000 draws across the six cases, separate from those in Tables~S20--S31.
 \begin{center}\small
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrrrrr@{}}
 \toprule

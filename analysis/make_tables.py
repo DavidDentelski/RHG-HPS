@@ -49,6 +49,22 @@ def basis(r, tag=""):
     )
 
 
+def alternative_schedule(grid, variants):
+    """Compute the check count for the allocation in Sec. IX B."""
+    from rhg_sweep.depth_model import Model
+    from rhg_sweep.depth_schedule import sections
+    import json
+
+    key = (16, 7, 3)
+    (alt,) = (r for r in variants if (r["T"], r["d"], r["p_per_mille"]) == key)
+    assert alt["std"] == grid[key]["std"]
+    replay = json.loads((ROOT / "experiments/memory/replay.json").read_bytes())
+    levels = replay["T16_d7_p003_Prior"]["schedule"]["levels"]
+    assert levels == [4, 4, 3, 3]
+    regions = sections(Model(alt["d"], alt["T"]), levels)
+    return dict(alt, levels=sum(len(region.known) for region in regions))
+
+
 def bodies(mem, low, gate, gaps):
     import measurements, low_noise, gap_data, gate_plots, tailored_data, algorithm_plots
 
@@ -58,7 +74,8 @@ def bodies(mem, low, gate, gaps):
         measurements.entry(grid[k])
         for k in sorted(grid, key=lambda x: (x[0], x[2], x[1]))
     )
-    yield from map(measurements.entry, variants)
+    alternative = alternative_schedule(grid, variants)
+    yield measurements.entry(alternative)
     yield from (l for l in low_noise.table_rows(low) if " & " in l)
     for rows, ps in [(grid, [3, 4, 5]), (low, [20, 25])]:
         for p in ps:
@@ -66,8 +83,7 @@ def bodies(mem, low, gate, gaps):
                 if p == q:
                     yield basis(dict(rows[t, d, q], T=t, d=d))
             if p == 3:
-                for r in variants:
-                    yield basis(r, " (" + r["levels"] + ")")
+                yield basis(alternative, " (alt.)")
     cases, tests, times = gaps
     yield from (
         l

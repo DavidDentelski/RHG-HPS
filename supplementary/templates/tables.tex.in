@@ -189,10 +189,8 @@ $T$ & $p$ & Distance & Checks & Draws & Preparations & Peak & \multicolumn{2}{c}
 @@S6@@
 @@S6@@
 \midrule
-\multicolumn{10}{l}{\itshape Earlier schedules at $p=0.3\%$ (shared standard draws)}\\
-@@S6@@
-@@S6@@
-@@S6@@
-@@S6@@
+\multicolumn{10}{l}{\itshape Alternative allocation across four segments (Sec.~IX\,B)}\\
 @@S6@@
 \bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The alternative allocation tests the four segments through stages $(4,4,3,3)$ of Table~S2, respectively.
+The two allocations share the same standard sample. Table~S9 gives the failure counts for each basis.

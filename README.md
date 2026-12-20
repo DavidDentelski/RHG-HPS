@@ -58,13 +58,15 @@ The [simulation guide](SIMULATIONS.md) gives commands for all experiment familie
 | Tables | Evidence |
 |---|---|
 | S1–S2 | Boundary convention and assembly geometry in `rhg_sweep/` and `experiments/memory/` |
-| S3–S6 | `data/measurements.csv`, including the five schedule variants |
+| S3–S6 | `data/measurements.csv`, 117 primary configurations and the alternative allocation in Sec. IX B |
 | S7–S13 | Memory counts above, `data/low_noise_d5.csv` and the three `data/low_p_*/` reports |
 | S14–S19 | `data/gap_confirmation_v1/` including the separate CPU benchmark |
 | S20–S31 | `data/gate_measurements.csv`, `gate_all_means.csv`, `clifford_histograms.json`, `S_d9_p3_T5_histogram.json` and final H records |
 | S32–S34 | `data/h_memory_v1/` and the S case of `data/clifford_six_confirmation/` |
 | S35–S41 | `data/circuits/` for five-qubit random circuits and `data/tsim/` for injection and teleportation |
 
-`reference.json` stores SHA-256 checksums of the released inputs, the 16 manuscript PDFs and each table's numerical rows with whitespace normalized. The reference values are independent of the generated files. After a full build, `verify.py` checks the inputs, all 963 rows and all 16 exact PDFs. A different renderer can change a PDF's bytes. Use `--allow-pdf-differences` only to diagnose that case and inspect the reported figures separately.
+For the empty-syndrome check below S14, `data/gap_confirmation_v1/empty_syndrome.csv` gives the target pass probability and the conditional mass of all patterns scoring at least as well as the empty pattern for each adjustable test. The table build checks the affected configurations and recomputes the median from the individual reductions.
+
+`reference.json` stores SHA-256 checksums of the released inputs, the 16 manuscript PDFs and each table's numerical rows with whitespace normalized. The reference values are independent of the generated files. After a full build, `verify.py` checks the inputs, all 955 rows and all 16 exact PDFs. A different renderer can change a PDF's bytes. Use `--allow-pdf-differences` only to diagnose that case and inspect the reported figures separately.
 
 The companion evidence archives contain the retained simulation batches, timing code and an audit script. They are optional for rebuilding the figures and tables. See [the simulation guide](SIMULATIONS.md) for sampling, seed conventions and limits on exact replay.

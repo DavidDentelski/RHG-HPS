@@ -113,7 +113,37 @@ def inputs():
                 assert len(group) == 45 and all(
                     r["holm_p"] < 0.05 and r["lo"] > 0 for r in group
                 )
+    check_empty_syndromes(tests)
     return cases, tests, times
+
+
+def check_empty_syndromes(tests):
+    """Reproduce the sensitivity check below S14 without drawing new samples."""
+    with (DATA / "empty_syndrome.csv").open(encoding="ascii", newline="") as f:
+        rows = list(csv.DictReader(f))
+    keys = [(r["d"], r["T"], r["p_per_mille"], r["node"]) for r in rows]
+    assert len(set(keys)) == len(rows) == 390
+    for score, expected in (("frozen", (0, 0)), ("partial", (18, 10))):
+        affected = []
+        for key, row in zip(keys, rows):
+            # If the cutoff falls within or before the empty pattern's tie
+            # group, score ranking alone can reject an empty syndrome.
+            target = float(row["target_pass"])
+            mass = float(row[score + "_mass_through_empty"])
+            assert 0 < target < 1 and 0 <= mass <= 1 + 1e-12
+            if mass > target + 1e-12:
+                affected.append("_".join(key[:3]))
+        excluded = set(affected)
+        assert (len(affected), len(excluded)) == expected
+        if score == "partial":
+            reductions = {
+                case: r["reduction"]
+                for (case, test, method), r in tests.items()
+                if test == LOCAL and method == score and r["status"] != "identical"
+            }
+            assert len(reductions) == 68 and excluded <= reductions.keys()
+            remaining = [x for k, x in reductions.items() if k not in excluded]
+            assert len(remaining) == 58 and round(median(remaining), 1) == 2.6
 
 
 def plot(cases, tests):

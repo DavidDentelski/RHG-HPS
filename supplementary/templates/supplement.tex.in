@@ -35,15 +35,24 @@ The term in $b$ retains the covariance of the two tests. Here $s$ estimates the 
  \label{eq:width}
  w=1.96\sqrt{\sum_{a\in\{\mathrm{HPS},\mathrm{Std}\}}s_a^2/\widehat{\LER}_a^2}.
 \end{equation}
-The reported interval for the percentage reduction is $[100(1-re^w),100(1-re^{-w})]$. To report a confidence interval, we require at least 25 draws in each arm on which at least one logical observable fails. Our precision target is at most five percentage points on the larger side of the interval. Sample sizes vary with anticipated failure rates. Some earlier arms were extended after interim inspection. These memory intervals are pointwise and do not correct for repeated looks, multiple comparisons or selection of a policy.
-
-For the five-layer $7\to9$ comparison at $p=0.3\%$, we observed $(4095,451)$ failures of the $(X,Z)$ tests in 90 million accepted HPS draws and $(3232,2072)$ in 85 million standard draws. For a single basis with $u$ failures the relative variance estimate is $(1/u-1/n)n/(n-1)$. The corresponding pointwise 95\% intervals for the reductions are $[-25.3,-14.3]\%$ for $X$ and $[77.2,81.4]\%$ for $Z$. The joint failure counts are $b=0$ for HPS and $b=1$ for the standard implementation. The interval for the paired mean reduction is $[15.8,22.2]\%$. A comparison between bases must account for their shared faults.
+The pointwise $95\%$ interval for the percentage reduction is $[100(1-re^w),100(1-re^{-w})]$.
+For a single basis with $u$ failures, the relative variance estimate is $(1/u-1/n)n/(n-1)$.
+We require at least 25 draws with a failure in each arm for a memory interval and target a margin of at most five percentage points on either side.
+The intervals do not adjust for interim sample-size decisions, policy selection or multiple comparisons.
 
 For the absolute error rates in Fig.~12, we report the interval $\widehat{\LER}\exp(\pm1.96s/\widehat{\LER})$ for each arm. In Figs.~3 and~12, the shaded bands connect the pointwise limits at adjacent simulated values.
 
-We track both the sum and the sum of squares of preparations to estimate a 95\% normal interval for the mean. We check the upper endpoint against the standard preparation count. In the depth extension, independent expansion of circuit faults agrees with the Stim detector error models for both terminations to numerical precision. Replaying the schedules verifies each site's gate order and release time.
+For the mean number of preparations, we use the sample variance across draws to form a normal $95\%$ interval and compare its upper limit with the budget.
+At $p=0.3$--$0.5\%$, the 117 memory configurations comprise $2{,}902{,}250{,}000$ accepted HPS draws and $5{,}541{,}750{,}000$ standard draws.
 
-\medskip\noindent\textbf{Sampling.} The 117 primary schedules and their thresholds were fixed before the final sampling run. We retained 71 original comparisons and four follow-ups with the same effective tests. We drew fresh selected samples at fixed sizes for the 33 settings with changed regions and the nine with changed tie probabilities alone. Each of these 42 settings reused its standard sample. We excluded the exploratory six-layer pilot. The primary grid thus contains 2,902,250,000 accepted HPS draws and 5,541,750,000 standard draws. Comparisons sharing samples are correlated. Because earlier results informed the rule, this grid is not an independent confirmation of the policy.
+\medskip\noindent\textbf{Clifford gates.}
+For each draw, we average the failure indicators of the two observables for $H$, three for $S$ or five for CNOT.
+The mean of these fractions estimates the gate LER. Their sample variance divided by the number of draws gives $s^2$ in Eq.~(\ref{eq:width}), retaining the correlations among observables.
+Comparisons that share the same standard sample are correlated.
+
+\medskip\noindent\textbf{Reproducing the results.}
+In the accompanying repository, run \mbox{python reproduce.py -{}-all} to generate the figures and tables from the supplied data, followed by \mbox{python verify.py} to check them.
+The file SIMULATIONS.md gives the commands and seeds for rerunning the simulations.
 
 \clearpage
 \suppsection{supp:tables}{Supplementary tables}
@@ -84,7 +93,9 @@ Stage & Operation & Regions & Checks\\
 \bottomrule
 \end{tabular}
 \end{center}
-\noindent\hypertarget{memory-record}{}\textbf{Memory results.} Each draw tests both terminations. Paired entries list HPS at $d$ first and the standard implementation (Std) at $d+2$ second. Preparations are measured means rounded to the nearest qubit. Checks count the distinct syndrome bits that can affect acceptance. For \input{status} primary comparisons, both ends of the pointwise 95\% interval are within five percentage points of the estimate. The last five rows use earlier schedules with shared standard draws. Base stops at $y$ pairing. Prior denotes an earlier extension, reaching stages $(5,4)$ for $9\to11$. Figures~3 and~4 use the primary schedules. The \hyperlink{low-noise-20}{$0.20\%$} and \hyperlink{low-noise-25}{$0.25\%$} tables follow separately.
+\noindent\hypertarget{memory-record}{}\textbf{Memory results.} Each draw tests both terminations. Paired entries list HPS at $d$ first and the standard implementation (Std) at $d+2$ second. Preparations are measured means rounded to the nearest qubit. Checks count the distinct syndrome bits that can affect acceptance. In \input{status} configurations in Figs.~3 and~4, the entire pointwise $95\%$ interval for the reduction in mean LER lies above zero.
+Table~S6 also gives the alternative allocation in Sec.~IX\,B. Tables~S7 and S8 cover the lower physical error rates.
+
 \par
 \input{tables}
 \input{low_noise_tables}
