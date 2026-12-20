@@ -1,0 +1,14 @@
+{
+  "case": "H_d5_p3_T5",
+  "design": "Independent fixed-size confirmation, ordinary endpoint PS against standard only.",
+  "primary": "Relative reduction of the arithmetic mean of X-Z and Z-X failure rates. Use the frozen score log ratio and two-sided pointwise 95% interval with within-shot covariance.",
+  "prior_evidence": "Do not pool the earlier arms with the confirmation. No optional stopping or retuning.",
+  "secondary": [
+    "X-Z",
+    "Z-X",
+    "mean preparations including retries",
+    "peak live sites"
+  ],
+  "shots_per_arm": 320000000,
+  "source_sha256": "439d30220cd3badf44775ba9cff689938ed0ead74e136fa734e388f3207f665b"
+}

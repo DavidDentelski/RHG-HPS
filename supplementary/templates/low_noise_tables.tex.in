@@ -1,0 +1,454 @@
+\clearpage\hypertarget{low-noise-20}{}
+\section*{Table S7. Memory at 0.20\% physical error rate}
+Each row compares HPS at $d$ with the standard memory at $d+2$.
+Draws are in millions per arm. Checks count the syndrome bits that can affect acceptance.
+A star marks saturation, where every active test requires zero events.
+The cost columns give the measured mean including retries, the preparation limit and the fraction of that limit used.
+Peak lists live qubits in the same order. Positive reductions favor HPS.
+Intervals are pointwise (Sec.~\ref{app:stats}).
+We tested $9\to11$ only at $T=8,12,16$.
+\par\medskip
+\begingroup\small\centering
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.21}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrrrr@{}}
+\toprule
+$T$ & Distance & Checks & Draws & Preparations & Used & Peak & \multicolumn{2}{c}{LER $\times10^6$} & Reduction [95\% CI]\\
+& & & (M) & HPS/Std & (\%) & HPS/Std & HPS & Std & (\%)\\
+\midrule
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+\addlinespace[3pt]
+@@S7@@
+@@S7@@
+@@S7@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\bigskip\noindent\textbf{Sampling at both rates.}
+We retained the rule of Appendix~B and recalibrated its tests at each physical rate.
+We drew fresh samples for both arms, first at $5\to7$, then at $7\to9$ and finally at $9\to11$.
+The three durations at $9\to11$ correspond to two, three and four complete four-layer segments.
+We chose these durations after the smaller-distance studies and repeated them at
+\hyperlink{low-noise-25}{$0.25\%$} after examining the $0.20\%$ results.
+
+\par\medskip\noindent\hypertarget{low-share}{}\textbf{Weighted share of tested checks.}
+For each of the 58 settings, give each check the probability that a single event there, with all other
+checks silent, would cause a retry under the acceptance criterion in Appendix~B. An untested check has weight zero.
+Divide the sum by $(T-1)d(d-1)$, counting $d(d-1)$ positions per layer and each end layer
+with half weight. At $T=8$, $p=0.20\%$ and $d=7$, 133 checks have unit weight and 11 have weight $0.14305$.
+At $d=9$, 194 have unit weight and 15 have weight $0.82729$. We use the unrounded
+weights to compute $v$. For $d$ uniformly sampled positions, $dv$ is their expected total weight.
+\clearpage\hypertarget{low-noise-25}{}
+\section*{Table S8. Memory at 0.25\% physical error rate}
+Each row compares HPS at $d$ with the standard memory at $d+2$.
+Draws are in millions per arm. Checks count the syndrome bits that can affect acceptance.
+A star marks saturation, where every active test requires zero events.
+The cost columns give the measured mean including retries, the preparation limit and the fraction of that limit used.
+Peak lists live qubits in the same order. Positive reductions favor HPS.
+Intervals are pointwise (Sec.~\ref{app:stats}).
+We tested $9\to11$ only at $T=8,12,16$.
+\par\medskip
+\begingroup\small\centering
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.21}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrrrr@{}}
+\toprule
+$T$ & Distance & Checks & Draws & Preparations & Used & Peak & \multicolumn{2}{c}{LER $\times10^6$} & Reduction [95\% CI]\\
+& & & (M) & HPS/Std & (\%) & HPS/Std & HPS & Std & (\%)\\
+\midrule
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+\addlinespace[3pt]
+@@S8@@
+@@S8@@
+@@S8@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\bigskip\noindent\textbf{Sample sizes at both rates.}
+For each distance pair and duration, we extrapolated the standard LER from $0.3\%$ and $0.4\%$
+with a power law in $p$ solely to choose the number of draws. We fixed equal sample sizes in both arms
+before sampling each setting, targeting 1,600 expected standard failures averaged over the two bases
+and rounding up to a multiple of 25,000 draws. Together with the \hyperlink{low-noise-20}{$0.20\%$}
+measurements, the 58 comparisons use 8,631,875,000 draws per arm.
+Both tables retain all intervals, including those wider than the primary precision target.
+
+\par\medskip\noindent\hypertarget{low-crossover}{}\textbf{Crossover at $5\to7$.}
+For each duration we linearly interpolated the estimated reduction $R$ as a function of $p$
+between the two adjacent rates bracketing zero among $0.20\%$, $0.25\%$ and $0.30\%$.
+The thirteen estimates range from $0.226\%$ to $0.288\%$, with median $0.261\%$.
+This range describes variation across durations. The simulations at $9\to11$ do not
+bracket a crossover at any of the three durations tested.
+
+\clearpage
+\hypertarget{memory-basis}{}
+\section*{Table S9. Memory failures by logical basis at \texorpdfstring{$p=0.3\%$}{p = 0.3\%}}
+\noindent For each implementation, $n$ is the number of completed memories. The $x$ and $z$ columns count failures of the $X_L$ and $Z_L$ tests, respectively. The $b$ memories that fail both tests contribute to both totals. Each basis error rate is its failure count divided by $n$. See Sec.~\ref{app:stats} for the mean LER and its uncertainty.
+\par\medskip\begingroup\centering\small
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{HPS at distance $d$} & \multicolumn{4}{c}{Standard implementation at $d+2$}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+$T$ & Distance & $n$ & $x$ & $z$ & $b$ & $n$ & $x$ & $z$ & $b$\\
+\midrule
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\addlinespace[2pt]
+@@S9@@
+@@S9@@
+@@S9@@
+\midrule
+\multicolumn{10}{l}{\itshape Alternative schedules in Table S6, using the same standard draws as the primary schedules}\\
+@@S9@@
+@@S9@@
+@@S9@@
+@@S9@@
+@@S9@@
+\bottomrule\end{tabular*}\par\endgroup
+
+\clearpage
+\section*{Table S10. Memory failures by logical basis at \texorpdfstring{$p=0.4\%$}{p = 0.4\%}}
+\noindent For each implementation, $n$ is the number of completed memories. The $x$ and $z$ columns count failures of the $X_L$ and $Z_L$ tests, respectively. The $b$ memories that fail both tests contribute to both totals. Each basis error rate is its failure count divided by $n$. See Sec.~\ref{app:stats} for the mean LER and its uncertainty.
+\par\medskip\begingroup\centering\small
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{HPS at distance $d$} & \multicolumn{4}{c}{Standard implementation at $d+2$}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+$T$ & Distance & $n$ & $x$ & $z$ & $b$ & $n$ & $x$ & $z$ & $b$\\
+\midrule
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\addlinespace[2pt]
+@@S10@@
+@@S10@@
+@@S10@@
+\bottomrule\end{tabular*}\par\endgroup
+
+\clearpage
+\section*{Table S11. Memory failures by logical basis at \texorpdfstring{$p=0.5\%$}{p = 0.5\%}}
+\noindent For each implementation, $n$ is the number of completed memories. The $x$ and $z$ columns count failures of the $X_L$ and $Z_L$ tests, respectively. The $b$ memories that fail both tests contribute to both totals. Each basis error rate is its failure count divided by $n$. See Sec.~\ref{app:stats} for the mean LER and its uncertainty.
+\par\medskip\begingroup\centering\small
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{HPS at distance $d$} & \multicolumn{4}{c}{Standard implementation at $d+2$}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+$T$ & Distance & $n$ & $x$ & $z$ & $b$ & $n$ & $x$ & $z$ & $b$\\
+\midrule
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\addlinespace[2pt]
+@@S11@@
+@@S11@@
+@@S11@@
+\bottomrule\end{tabular*}\par\endgroup
+
+\clearpage
+\section*{Table S12. Memory failures by logical basis at \texorpdfstring{$p=0.20\%$}{p = 0.20\%}}
+\noindent For each implementation, $n$ is the number of completed memories. The $x$ and $z$ columns count failures of the $X_L$ and $Z_L$ tests, respectively. The $b$ memories that fail both tests contribute to both totals. Each basis error rate is its failure count divided by $n$. See Sec.~\ref{app:stats} for the mean LER and its uncertainty.
+\par\medskip\begingroup\centering\small
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{HPS at distance $d$} & \multicolumn{4}{c}{Standard implementation at $d+2$}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+$T$ & Distance & $n$ & $x$ & $z$ & $b$ & $n$ & $x$ & $z$ & $b$\\
+\midrule
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+\addlinespace[2pt]
+@@S12@@
+@@S12@@
+@@S12@@
+\bottomrule\end{tabular*}\par\endgroup
+
+\clearpage
+\section*{Table S13. Memory failures by logical basis at \texorpdfstring{$p=0.25\%$}{p = 0.25\%}}
+\noindent For each implementation, $n$ is the number of completed memories. The $x$ and $z$ columns count failures of the $X_L$ and $Z_L$ tests, respectively. The $b$ memories that fail both tests contribute to both totals. Each basis error rate is its failure count divided by $n$. See Sec.~\ref{app:stats} for the mean LER and its uncertainty.
+\par\medskip\begingroup\centering\small
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{HPS at distance $d$} & \multicolumn{4}{c}{Standard implementation at $d+2$}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+$T$ & Distance & $n$ & $x$ & $z$ & $b$ & $n$ & $x$ & $z$ & $b$\\
+\midrule
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+\addlinespace[2pt]
+@@S13@@
+@@S13@@
+@@S13@@
+\bottomrule\end{tabular*}\par\endgroup

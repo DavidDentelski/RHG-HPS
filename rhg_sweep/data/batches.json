@@ -1,0 +1,81 @@
+{
+  "4-5-ps": {
+    "n": 25000,
+    "seed": 180700000,
+    "words": "18db9cd730f591cc2818fab75f0b9ea4452bfa1a82298c45d60bd8483cbb073c",
+    "fail": "3067e413c833bc94c7ac337d268ecdc6cffc5b2d954bd719318d985bce70c8b9",
+    "cost": "b39998c2d213fcd5376959ca3000bc90430e18249cc91aa4f4cd4bde838b1e0b"
+  },
+  "4-5-std": {
+    "n": 25000,
+    "seed": 180100000,
+    "words": "5f67ea1ec8ae68c9e88fe7f17ea066496a23dd6565c94b09b1053e289c2f13a5",
+    "fail": "1e9c51dba1f2053f19604affad1e6277e145ecedea832a5e2637888e94b94e0f",
+    "cost": "2d0293375287d9682bd5c862424220458678d828233101cf27bd25a83d15ac5f"
+  },
+  "4-7-ps": {
+    "n": 25000,
+    "seed": 1600000,
+    "words": "5cfbafe88d629b7d342a4368f7e12161be7d271cf3f20c34c179fd7fae4a69e2",
+    "fail": "36fa42750139ad440e87664780380afc0de71f15ce3d307b87cbc18631f0b3e8",
+    "cost": "f80d6e44a0b3a9ef15a2d283755425ed81df47c901bb222b6864451ef56d6720"
+  },
+  "4-7-std": {
+    "n": 25000,
+    "seed": 910000,
+    "words": "ebef3215da148e28058677871ababee3d3a8901966a6117fca9c3e04c67e31de",
+    "fail": "c5ad852b20e1909c8abcef679b0b458f55d8f3e0b6b16eb3f928002cbdca84bb",
+    "cost": "bde18b359dce053745c22a5fc3200479c965cf832b5b35f8af7da0ef3ea2d681",
+    "decoder_only": true
+  },
+  "4-9-ps": {
+    "n": 25000,
+    "seed": 49300000,
+    "words": "f8407f5caf82bbe27e1599bcaae9e6fd7b37c9fc596d2fa1e022e43adbdadda7",
+    "fail": "5b4b67b5d68e02c992760de07640472efe53a7f7553865f83262d0a74efc3e5d",
+    "cost": "27b39253eb91272db61070b811f4bee0d4cf61c8269748515243c2295c34eb8a"
+  },
+  "4-9-std": {
+    "n": 25000,
+    "seed": 47001000,
+    "words": "d737114a960062c30b2c218deacbc81f000b142f78013e076c8816425addc33a",
+    "fail": "4293fd85945edcf078336567cc2af6af69620e900d15f531d0e4b4ab417b6458",
+    "cost": "c9db275b45731857aeae9d8b6797de7731c55034c4b3c9e532ef6a88bd3d1a92",
+    "decoder_only": true
+  },
+  "8-5-ps": {
+    "n": 25000,
+    "seed": 84602000,
+    "words": "93e4fb1c2631c7ebd4b089a6100a7843031b17eb3ed51bf324aba0b9e67e7c49",
+    "fail": "f806c5602bb8a7c841c310c60c5e01f54e3ed926244f479cc9fbcb4a5c06002e",
+    "cost": "4e7b5f60b3cdee3f3c7f557b277253d7579ea8a65d2729404b3ab3888e46f584"
+  },
+  "8-5-std": {
+    "n": 25000,
+    "seed": 73207000,
+    "words": "8b7f5687ff49d1c68323790cc177a9be40df731c68b3509245c6ecce752ba3b1",
+    "fail": "e323965a3dffcfa73e8ee118fe3ae54b85170da61882278bd57a3933d1fe4afe",
+    "cost": ""
+  },
+  "8-7-std": {
+    "n": 25000,
+    "seed": 88309000,
+    "words": "1e6b71bcc5b7f53e89134c1485df4917dae41acaedca6dd77650317a293b9c59",
+    "fail": "39f2605aa18a4caf02c0e78350254556c54ee1cc6561ee9f3bc774e0f5ab54e8",
+    "cost": "4e8e1d7ec3936014632b7b751e58f9d5c3160dd88d236e337305cd427e536421"
+  },
+  "8-9-ps": {
+    "n": 25000,
+    "seed": 85008000,
+    "words": "1cce5633eccc1d4df9ef06e8a725e74d16fdd895b3212c8e791a1addfbd179ee",
+    "fail": "d3381c234941ff7c754a3619161dd29e7cb4213ab05bcd8f40f0703cd890a68e",
+    "cost": "2fab6f3cf4f898d063289bf213ba73829dc0f64d108377f7fc20fa23c0164970"
+  },
+  "8-9-std": {
+    "n": 25000,
+    "seed": 73211000,
+    "words": "9fccfb939374a8c511f1d7fecb8ccbc5d09261610870aa3a0db71a441c87e53b",
+    "fail": "fc688f1fca3c728c0fda6be180447dc7f44043c4f636a0cd81aef38056136c03",
+    "cost": ""
+  }
+}

@@ -1,0 +1,48 @@
+\clearpage
+\hypertarget{six-record}{}\section*{Observable-specific Clifford tests}
+\noindent The six follow-up comparisons in Appendix~D use $p=0.3\%$ and fresh draws for every arm. The Hadamard tests measure $X\to Z$ and the phase test measures $X\to Y$. Both nine-layer tests fix the first segment. The four columns refer to the standard implementation ($A$), original HPS ($O$), ordinary HPS on the same assembly as the targeted policy ($B$), and targeted HPS ($C$).
+\par\bigskip\noindent\textbf{Table S32. Failures and joint failure counts}\par\smallskip
+\noindent Draws are in millions per arm. The last two columns count joint failures on the same draw. The standard sample is independent. Across the six cases, each policy uses 867,175,000 draws. All samples are separate from the gate tables and exclude the pilot.
+\begin{center}\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrrrrr@{}}
+\toprule
+Gate & $T$ & Distance & Draws (M) & $A$ & $O$ & $B$ & $C$ & $C\cap O$ & $C\cap B$\\\midrule
+@@S32@@
+@@S32@@
+@@S32@@
+@@S32@@
+@@S32@@
+@@S32@@
+\bottomrule
+\end{tabular*}
+\end{center}
+\par\bigskip\noindent\textbf{Table S33. Reduction in the logical error rate for the targeted policy}\par\smallskip
+\noindent Each column compares $C$ with the indicated reference. Values are percentages with pointwise 95\% intervals. Positive values favor $C$. Comparisons with $B$ and $O$ account for pairing. The final two columns coincide where $B=O$.
+\begin{center}\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccrrr@{}}
+\toprule
+Gate & Product & $T$ & Distance & Standard $A$ & Original HPS $O$ & Matched HPS $B$\\\midrule
+@@S33@@
+@@S33@@
+@@S33@@
+@@S33@@
+@@S33@@
+@@S33@@
+\bottomrule
+\end{tabular*}
+\end{center}
+\par\bigskip\noindent\textbf{Table S34. Preparations and peak occupancy}\par\smallskip
+\noindent Mean preparations include rejected attempts. The upper endpoints of the 95\% intervals for the selected means are compared with the fixed preparation count for $A$. Peak occupancy counts simultaneously live sites in the scheduled assembly.
+\begin{center}\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrrrr@{}}
+\toprule
+Gate & $T$ & Distance & Mean $O$ & Mean $B$ & Mean $C$ & Budget $A$ & Upper 95\% ($O/B/C$) & Peak ($O/B/C/A$)\\\midrule
+@@S34@@
+@@S34@@
+@@S34@@
+@@S34@@
+@@S34@@
+@@S34@@
+\bottomrule
+\end{tabular*}
+\end{center}

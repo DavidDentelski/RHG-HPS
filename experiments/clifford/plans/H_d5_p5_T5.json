@@ -1,0 +1,778 @@
+{
+ "cost_histogram": [],
+ "peak": 125,
+ "cap": 136,
+ "budget": 635,
+ "ids": [
+  30,
+  31
+ ],
+ "active": [
+  30,
+  31
+ ],
+ "order": [
+  31,
+  30
+ ],
+ "history": [
+  {
+   "added": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "cut": [
+    0,
+    1.0
+   ],
+   "expected": 377.5094106367753,
+   "checks": 12
+  },
+  {
+   "added": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "cut": [
+    0,
+    1.0
+   ],
+   "expected": 419.3407121195282,
+   "checks": 18
+  },
+  {
+   "added": [
+    27,
+    28,
+    29
+   ],
+   "cut": [
+    0,
+    1.0
+   ],
+   "expected": 591.7178742332806,
+   "checks": 36
+  },
+  {
+   "added": [
+    30,
+    31
+   ],
+   "cut": [
+    2,
+    0.49351525843557464
+   ],
+   "expected": 630.555,
+   "checks": 47
+  }
+ ],
+ "cuts": [
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   2,
+   0.49351525843557464
+  ],
+  [
+   2,
+   0.49351525843557464
+  ],
+  [
+   99999,
+   1.0
+  ],
+  [
+   99999,
+   1.0
+  ]
+ ],
+ "trace": [
+  {
+   "distance": 5,
+   "step": 1,
+   "operation": "region 8",
+   "live_before": 0,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 3,
+   "live_during": 48,
+   "CZ_count": 72,
+   "measured_and_released": 12,
+   "live_after": 36,
+   "peak_so_far": 48
+  },
+  {
+   "distance": 5,
+   "step": 2,
+   "operation": "region 9",
+   "live_before": 36,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 48,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 47,
+   "peak_so_far": 48
+  },
+  {
+   "distance": 5,
+   "step": 3,
+   "operation": "region 22",
+   "live_before": 47,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 47,
+   "CZ_count": 8,
+   "measured_and_released": 4,
+   "live_after": 43,
+   "peak_so_far": 48
+  },
+  {
+   "distance": 5,
+   "step": 4,
+   "operation": "region 10",
+   "live_before": 43,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 55,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 54,
+   "peak_so_far": 55
+  },
+  {
+   "distance": 5,
+   "step": 5,
+   "operation": "region 11",
+   "live_before": 54,
+   "prepared": 2,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 56,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 56,
+   "peak_so_far": 56
+  },
+  {
+   "distance": 5,
+   "step": 6,
+   "operation": "region 23",
+   "live_before": 56,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 56,
+   "CZ_count": 2,
+   "measured_and_released": 1,
+   "live_after": 55,
+   "peak_so_far": 56
+  },
+  {
+   "distance": 5,
+   "step": 7,
+   "operation": "region 14",
+   "live_before": 55,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 67,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 66,
+   "peak_so_far": 67
+  },
+  {
+   "distance": 5,
+   "step": 8,
+   "operation": "region 15",
+   "live_before": 66,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 70,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 70,
+   "peak_so_far": 70
+  },
+  {
+   "distance": 5,
+   "step": 9,
+   "operation": "region 25",
+   "live_before": 70,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 70,
+   "CZ_count": 2,
+   "measured_and_released": 0,
+   "live_after": 70,
+   "peak_so_far": 70
+  },
+  {
+   "distance": 5,
+   "step": 10,
+   "operation": "region 16",
+   "live_before": 70,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 74,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 74,
+   "peak_so_far": 74
+  },
+  {
+   "distance": 5,
+   "step": 11,
+   "operation": "region 17",
+   "live_before": 74,
+   "prepared": 1,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 75,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 75,
+   "peak_so_far": 75
+  },
+  {
+   "distance": 5,
+   "step": 12,
+   "operation": "region 26",
+   "live_before": 75,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 75,
+   "CZ_count": 1,
+   "measured_and_released": 0,
+   "live_after": 75,
+   "peak_so_far": 75
+  },
+  {
+   "distance": 5,
+   "step": 13,
+   "operation": "region 29",
+   "live_before": 75,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 75,
+   "CZ_count": 25,
+   "measured_and_released": 30,
+   "live_after": 45,
+   "peak_so_far": 75
+  },
+  {
+   "distance": 5,
+   "step": 14,
+   "operation": "region 6",
+   "live_before": 45,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 93,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 77,
+   "peak_so_far": 93
+  },
+  {
+   "distance": 5,
+   "step": 15,
+   "operation": "region 7",
+   "live_before": 77,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 89,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 88,
+   "peak_so_far": 93
+  },
+  {
+   "distance": 5,
+   "step": 16,
+   "operation": "region 21",
+   "live_before": 88,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 88,
+   "CZ_count": 8,
+   "measured_and_released": 4,
+   "live_after": 84,
+   "peak_so_far": 93
+  },
+  {
+   "distance": 5,
+   "step": 17,
+   "operation": "region 12",
+   "live_before": 84,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 96,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 94,
+   "peak_so_far": 96
+  },
+  {
+   "distance": 5,
+   "step": 18,
+   "operation": "region 13",
+   "live_before": 94,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 98,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 98,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 19,
+   "operation": "region 24",
+   "live_before": 98,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 98,
+   "CZ_count": 2,
+   "measured_and_released": 0,
+   "live_after": 98,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 20,
+   "operation": "region 28",
+   "live_before": 98,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 98,
+   "CZ_count": 10,
+   "measured_and_released": 13,
+   "live_after": 85,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 21,
+   "operation": "region 31",
+   "live_before": 85,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 85,
+   "CZ_count": 13,
+   "measured_and_released": 17,
+   "live_after": 68,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 22,
+   "operation": "release",
+   "live_before": 68,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 68,
+   "CZ_count": 0,
+   "measured_and_released": 23,
+   "live_after": 45,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 23,
+   "operation": "region 0",
+   "live_before": 45,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 93,
+   "CZ_count": 72,
+   "measured_and_released": 20,
+   "live_after": 73,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 24,
+   "operation": "region 1",
+   "live_before": 73,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 85,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 83,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 25,
+   "operation": "region 18",
+   "live_before": 83,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 83,
+   "CZ_count": 8,
+   "measured_and_released": 6,
+   "live_after": 77,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 26,
+   "operation": "region 2",
+   "live_before": 77,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 125,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 109,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 27,
+   "operation": "region 3",
+   "live_before": 109,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 121,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 119,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 28,
+   "operation": "region 19",
+   "live_before": 119,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 119,
+   "CZ_count": 8,
+   "measured_and_released": 6,
+   "live_after": 113,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 29,
+   "operation": "region 4",
+   "live_before": 113,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 125,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 123,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 30,
+   "operation": "region 5",
+   "live_before": 123,
+   "prepared": 2,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 125,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 125,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 31,
+   "operation": "region 20",
+   "live_before": 125,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 125,
+   "CZ_count": 2,
+   "measured_and_released": 2,
+   "live_after": 123,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 32,
+   "operation": "region 27",
+   "live_before": 123,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 123,
+   "CZ_count": 10,
+   "measured_and_released": 14,
+   "live_after": 109,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 33,
+   "operation": "region 30",
+   "live_before": 109,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 109,
+   "CZ_count": 10,
+   "measured_and_released": 14,
+   "live_after": 95,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 34,
+   "operation": "attach",
+   "live_before": 95,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 95,
+   "CZ_count": 22,
+   "measured_and_released": 0,
+   "live_after": 95,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 35,
+   "operation": "release",
+   "live_before": 95,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 95,
+   "CZ_count": 0,
+   "measured_and_released": 54,
+   "live_after": 41,
+   "peak_so_far": 125
+  }
+ ],
+ "g": "H",
+ "d": 5,
+ "p": 5,
+ "T": 5,
+ "hashes": [
+  [
+   "f6f2b5744a0b19a18c2d579f2bbb45b3cf37dfbc58c271581919a126c013aa34",
+   "49133c34dd9d400d9b6c288e62a0a2fec193d992813e0297f6eb490931f09095"
+  ],
+  [
+   "9081b1d7df4b54be4c58134eaf537060c5161915e9b68b617c87a35d0c80184d",
+   "85647bbe6c7185f5062a6ef09c573e7d63572a8c0cb2b712ea4806723e7fa710"
+  ]
+ ],
+ "validation": [
+  [
+   {
+    "name": "X-Z",
+    "checks": 100,
+    "used": 100,
+    "determined": 101,
+    "error": 1.6653345369377348e-16,
+    "graphlike": 5
+   },
+   {
+    "name": "Z-X",
+    "checks": 140,
+    "used": 140,
+    "determined": 141,
+    "error": 1.1102230246251565e-16,
+    "graphlike": 5
+   }
+  ],
+  [
+   {
+    "name": "X-Z",
+    "checks": 210,
+    "used": 210,
+    "determined": 211,
+    "error": 1.1102230246251565e-16,
+    "graphlike": 7
+   },
+   {
+    "name": "Z-X",
+    "checks": 294,
+    "used": 294,
+    "determined": 295,
+    "error": 5.551115123125783e-17,
+    "graphlike": 7
+   }
+  ]
+ ],
+ "smoke": [
+  "b9dd22ec28df130142ab4be1729252e57b60a116553091abfbb4f24033cf813e",
+  "2ef3f14677f0242176c88bf623cb4ec4f2d719c69d7f7dd62e12a7f661cf2d24"
+ ]
+}

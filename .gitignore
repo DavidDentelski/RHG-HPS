@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+output/
+*.so
+*.aux
+*.log
+*.out
+*.synctex.gz
+.idea/
+.DS_Store

@@ -1,0 +1,367 @@
+\clearpage
+\hypertarget{gate-record}{}\section*{Logical gates}
+\subsection*{Clifford operations at \texorpdfstring{$T=9$ and $p=0.5\%$}{T = 9 and p = 0.5\%}}
+\noindent Entries list HPS with the full budget, HPS with a fixed first segment and the shared standard implementation, in that order. Upper limits refer to mean preparations for each selected policy. Reductions are in percent with pointwise 95\% intervals. CX denotes CNOT.\par
+\par\medskip\noindent\textbf{Table S20. Resources and reduction in the mean LER over all tested observables}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrrr@{}}\toprule
+Gate & Pair & Draws (M) & Preps. & Upper 95\% & Peak & Full budget & Fixed first\\\midrule
+@@S20@@
+@@S20@@
+@@S20@@
+@@S20@@
+@@S20@@
+@@S20@@
+@@S20@@
+@@S20@@
+@@S20@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\medskip\noindent\textbf{Table S21. Failures and error reduction for each Pauli product}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrr@{}}\toprule
+Gate & Distance & Test & Failures & Full budget & Fixed first segment\\\midrule
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+@@S21@@
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+@@S21@@
+@@S21@@
+@@S21@@
+\addlinespace[2pt]
+@@S21@@
+@@S21@@
+@@S21@@
+@@S21@@
+@@S21@@
+\bottomrule\end{tabular*}\par\endgroup
+\clearpage
+\subsection*{Clifford operations at \texorpdfstring{$T=9$ and $p=0.4\%$}{T = 9 and p = 0.4\%}}
+\noindent Entries list HPS with the full budget, HPS with a fixed first segment and the shared standard implementation, in that order. Upper limits refer to mean preparations for each selected policy. Reductions are in percent with pointwise 95\% intervals. CX denotes CNOT.\par
+\par\medskip\noindent\textbf{Table S22. Resources and reduction in the mean LER over all tested observables}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrrr@{}}\toprule
+Gate & Pair & Draws (M) & Preps. & Upper 95\% & Peak & Full budget & Fixed first\\\midrule
+@@S22@@
+@@S22@@
+@@S22@@
+@@S22@@
+@@S22@@
+@@S22@@
+@@S22@@
+@@S22@@
+@@S22@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\medskip\noindent\textbf{Table S23. Failures and error reduction for each Pauli product}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrr@{}}\toprule
+Gate & Distance & Test & Failures & Full budget & Fixed first segment\\\midrule
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+@@S23@@
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+@@S23@@
+@@S23@@
+@@S23@@
+\addlinespace[2pt]
+@@S23@@
+@@S23@@
+@@S23@@
+@@S23@@
+@@S23@@
+\bottomrule\end{tabular*}\par\endgroup
+\clearpage
+\subsection*{Clifford operations at \texorpdfstring{$T=9$ and $p=0.3\%$}{T = 9 and p = 0.3\%}}
+\noindent Entries list HPS with the full budget, HPS with a fixed first segment and the shared standard implementation, in that order. Upper limits refer to mean preparations for each selected policy. Reductions are in percent with pointwise 95\% intervals. CX denotes CNOT.\par
+\par\medskip\noindent\textbf{Table S24. Resources and reduction in the mean LER over all tested observables}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrrr@{}}\toprule
+Gate & Pair & Draws (M) & Preps. & Upper 95\% & Peak & Full budget & Fixed first\\\midrule
+@@S24@@
+@@S24@@
+@@S24@@
+@@S24@@
+@@S24@@
+@@S24@@
+@@S24@@
+@@S24@@
+@@S24@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\medskip\noindent\textbf{Table S25. Failures and error reduction for each Pauli product}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrr@{}}\toprule
+Gate & Distance & Test & Failures & Full budget & Fixed first segment\\\midrule
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+@@S25@@
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+@@S25@@
+@@S25@@
+@@S25@@
+\addlinespace[2pt]
+@@S25@@
+@@S25@@
+@@S25@@
+@@S25@@
+@@S25@@
+\bottomrule\end{tabular*}\par\endgroup
+\clearpage
+\subsection*{Clifford operations at \texorpdfstring{$T=5$ and $p=0.5\%$}{T = 5 and p = 0.5\%}}
+\noindent Entries list HPS and the standard implementation, in that order. Upper limits refer to mean preparations for each selected policy. Reductions are in percent with pointwise 95\% intervals. CX denotes CNOT.\par
+\par\medskip\noindent\textbf{Table S26. Resources and reduction in the mean LER over all tested observables}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrr@{}}\toprule
+Gate & Pair & Draws (M) & Preps. & Upper 95\% & Peak & Endpoint\\\midrule
+@@S26@@
+@@S26@@
+@@S26@@
+@@S26@@
+@@S26@@
+@@S26@@
+@@S26@@
+@@S26@@
+@@S26@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\medskip\noindent\textbf{Table S27. Failures and error reduction for each Pauli product}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrr@{}}\toprule
+Gate & Distance & Test & Failures & Endpoint\\\midrule
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+@@S27@@
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+@@S27@@
+@@S27@@
+@@S27@@
+\addlinespace[2pt]
+@@S27@@
+@@S27@@
+@@S27@@
+@@S27@@
+@@S27@@
+\bottomrule\end{tabular*}\par\endgroup
+\clearpage
+\subsection*{Clifford operations at \texorpdfstring{$T=5$ and $p=0.4\%$}{T = 5 and p = 0.4\%}}
+\noindent Entries list HPS and the standard implementation, in that order. Upper limits refer to mean preparations for each selected policy. Reductions are in percent with pointwise 95\% intervals. CX denotes CNOT.\par
+\par\medskip\noindent\textbf{Table S28. Resources and reduction in the mean LER over all tested observables}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrr@{}}\toprule
+Gate & Pair & Draws (M) & Preps. & Upper 95\% & Peak & Endpoint\\\midrule
+@@S28@@
+@@S28@@
+@@S28@@
+@@S28@@
+@@S28@@
+@@S28@@
+@@S28@@
+@@S28@@
+@@S28@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\medskip\noindent\textbf{Table S29. Failures and error reduction for each Pauli product}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrr@{}}\toprule
+Gate & Distance & Test & Failures & Endpoint\\\midrule
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+@@S29@@
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+@@S29@@
+@@S29@@
+@@S29@@
+\addlinespace[2pt]
+@@S29@@
+@@S29@@
+@@S29@@
+@@S29@@
+@@S29@@
+\bottomrule\end{tabular*}\par\endgroup
+\clearpage
+\subsection*{Clifford operations at \texorpdfstring{$T=5$ and $p=0.3\%$}{T = 5 and p = 0.3\%}}
+\noindent Entries list HPS and the standard implementation, in that order. Upper limits refer to mean preparations for each selected policy. Reductions are in percent with pointwise 95\% intervals. CX denotes CNOT.\par
+\par\medskip\noindent\textbf{Table S30. Resources and reduction in the mean LER over all tested observables}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrrrr@{}}\toprule
+Gate & Pair & Draws (M) & Preps. & Upper 95\% & Peak & Endpoint\\\midrule
+@@S30@@
+@@S30@@
+@@S30@@
+@@S30@@
+@@S30@@
+@@S30@@
+@@S30@@
+@@S30@@
+@@S30@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\medskip\noindent\textbf{Table S31. Failures and error reduction for each Pauli product}\par\smallskip
+\begingroup\small\centering\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrr@{}}\toprule
+Gate & Distance & Test & Failures & Endpoint\\\midrule
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+@@S31@@
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+@@S31@@
+@@S31@@
+@@S31@@
+\addlinespace[2pt]
+@@S31@@
+@@S31@@
+@@S31@@
+@@S31@@
+@@S31@@
+\bottomrule\end{tabular*}\par\endgroup
+\par\smallskip\noindent For $S$ at $9\to11$, the interval for the mean uses a conservative bound on joint failures (Appendix~D).
+\par\medskip\noindent\textbf{Independent Hadamard confirmation.}
+The $5\to7$ Hadamard entries above use 320 million fresh draws per arm. In the initial 33.925 million draws per arm,
+the HPS and standard failure counts were $11{,}476/8{,}393$ for $X\to Z$ and $2{,}392/5{,}674$ for $Z\to X$.
+The numbers of draws failing both tests were 3 and 4 in the initial sample and 29 and 49 in the confirmation. The initial reduction
+in the mean LER was $1.41\%$ with interval $[-0.92,3.70]\%$. The two samples remain separate.

@@ -1,0 +1,4160 @@
+{
+ "cost_histogram": [],
+ "peak": 189,
+ "cap": 338,
+ "budget": 2286,
+ "ids": [
+  32,
+  65,
+  78,
+  79,
+  93,
+  94
+ ],
+ "active": [
+  32,
+  65,
+  78,
+  79,
+  93,
+  94
+ ],
+ "order": [
+  65,
+  32,
+  94,
+  93,
+  79,
+  78
+ ],
+ "history": [
+  {
+   "added": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "cut": [
+    0,
+    1.0
+   ],
+   "expected": 1323.572869514306,
+   "checks": 48
+  },
+  {
+   "added": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+   ],
+   "cut": [
+    0,
+    1.0
+   ],
+   "expected": 1386.3413708476849,
+   "checks": 60
+  },
+  {
+   "added": [
+    27,
+    28,
+    29,
+    60,
+    61,
+    62,
+    75,
+    76,
+    77,
+    90,
+    91,
+    92
+   ],
+   "cut": [
+    0,
+    1.0
+   ],
+   "expected": 1768.435324261329,
+   "checks": 120
+  },
+  {
+   "added": [
+    30,
+    31,
+    63,
+    64,
+    78,
+    79,
+    93,
+    94
+   ],
+   "cut": [
+    0,
+    1.0
+   ],
+   "expected": 2205.253301810505,
+   "checks": 156
+  },
+  {
+   "added": [
+    32,
+    65
+   ],
+   "cut": [
+    3,
+    0.5953105577221791
+   ],
+   "expected": 2269.998,
+   "checks": 182
+  }
+ ],
+ "cuts": [
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   3,
+   0.5953105577221791
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   3,
+   0.5953105577221791
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   99999,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   99999,
+   1.0
+  ],
+  [
+   99999,
+   1.0
+  ]
+ ],
+ "trace": [
+  {
+   "distance": 5,
+   "step": 1,
+   "operation": "region 33",
+   "live_before": 0,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 3,
+   "live_during": 48,
+   "CZ_count": 72,
+   "measured_and_released": 20,
+   "live_after": 28,
+   "peak_so_far": 48
+  },
+  {
+   "distance": 5,
+   "step": 2,
+   "operation": "region 34",
+   "live_before": 28,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 40,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 38,
+   "peak_so_far": 48
+  },
+  {
+   "distance": 5,
+   "step": 3,
+   "operation": "region 51",
+   "live_before": 38,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 38,
+   "CZ_count": 8,
+   "measured_and_released": 6,
+   "live_after": 32,
+   "peak_so_far": 48
+  },
+  {
+   "distance": 5,
+   "step": 4,
+   "operation": "region 35",
+   "live_before": 32,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 80,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 64,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 5,
+   "operation": "region 36",
+   "live_before": 64,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 76,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 74,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 6,
+   "operation": "region 52",
+   "live_before": 74,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 74,
+   "CZ_count": 8,
+   "measured_and_released": 6,
+   "live_after": 68,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 7,
+   "operation": "region 37",
+   "live_before": 68,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 80,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 78,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 8,
+   "operation": "region 38",
+   "live_before": 78,
+   "prepared": 2,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 80,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 80,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 9,
+   "operation": "region 53",
+   "live_before": 80,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 80,
+   "CZ_count": 2,
+   "measured_and_released": 2,
+   "live_after": 78,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 10,
+   "operation": "region 60",
+   "live_before": 78,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 78,
+   "CZ_count": 10,
+   "measured_and_released": 14,
+   "live_after": 64,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 11,
+   "operation": "region 63",
+   "live_before": 64,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 64,
+   "CZ_count": 10,
+   "measured_and_released": 14,
+   "live_after": 50,
+   "peak_so_far": 80
+  },
+  {
+   "distance": 5,
+   "step": 12,
+   "operation": "region 41",
+   "live_before": 50,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 98,
+   "CZ_count": 72,
+   "measured_and_released": 12,
+   "live_after": 86,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 13,
+   "operation": "region 42",
+   "live_before": 86,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 98,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 97,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 14,
+   "operation": "region 55",
+   "live_before": 97,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 97,
+   "CZ_count": 8,
+   "measured_and_released": 4,
+   "live_after": 93,
+   "peak_so_far": 98
+  },
+  {
+   "distance": 5,
+   "step": 15,
+   "operation": "region 43",
+   "live_before": 93,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 105,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 104,
+   "peak_so_far": 105
+  },
+  {
+   "distance": 5,
+   "step": 16,
+   "operation": "region 44",
+   "live_before": 104,
+   "prepared": 2,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 106,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 106,
+   "peak_so_far": 106
+  },
+  {
+   "distance": 5,
+   "step": 17,
+   "operation": "region 56",
+   "live_before": 106,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 106,
+   "CZ_count": 2,
+   "measured_and_released": 1,
+   "live_after": 105,
+   "peak_so_far": 106
+  },
+  {
+   "distance": 5,
+   "step": 18,
+   "operation": "region 47",
+   "live_before": 105,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 117,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 116,
+   "peak_so_far": 117
+  },
+  {
+   "distance": 5,
+   "step": 19,
+   "operation": "region 48",
+   "live_before": 116,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 120,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 120,
+   "peak_so_far": 120
+  },
+  {
+   "distance": 5,
+   "step": 20,
+   "operation": "region 58",
+   "live_before": 120,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 120,
+   "CZ_count": 2,
+   "measured_and_released": 0,
+   "live_after": 120,
+   "peak_so_far": 120
+  },
+  {
+   "distance": 5,
+   "step": 21,
+   "operation": "region 49",
+   "live_before": 120,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 124,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 124,
+   "peak_so_far": 124
+  },
+  {
+   "distance": 5,
+   "step": 22,
+   "operation": "region 50",
+   "live_before": 124,
+   "prepared": 1,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 125,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 125,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 23,
+   "operation": "region 59",
+   "live_before": 125,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 125,
+   "CZ_count": 1,
+   "measured_and_released": 0,
+   "live_after": 125,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 24,
+   "operation": "region 62",
+   "live_before": 125,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 125,
+   "CZ_count": 25,
+   "measured_and_released": 30,
+   "live_after": 95,
+   "peak_so_far": 125
+  },
+  {
+   "distance": 5,
+   "step": 25,
+   "operation": "region 39",
+   "live_before": 95,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 143,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 127,
+   "peak_so_far": 143
+  },
+  {
+   "distance": 5,
+   "step": 26,
+   "operation": "region 40",
+   "live_before": 127,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 139,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 138,
+   "peak_so_far": 143
+  },
+  {
+   "distance": 5,
+   "step": 27,
+   "operation": "region 54",
+   "live_before": 138,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 138,
+   "CZ_count": 8,
+   "measured_and_released": 4,
+   "live_after": 134,
+   "peak_so_far": 143
+  },
+  {
+   "distance": 5,
+   "step": 28,
+   "operation": "region 45",
+   "live_before": 134,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 146,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 144,
+   "peak_so_far": 146
+  },
+  {
+   "distance": 5,
+   "step": 29,
+   "operation": "region 46",
+   "live_before": 144,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 148,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 148,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 30,
+   "operation": "region 57",
+   "live_before": 148,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 148,
+   "CZ_count": 2,
+   "measured_and_released": 0,
+   "live_after": 148,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 31,
+   "operation": "region 61",
+   "live_before": 148,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 148,
+   "CZ_count": 10,
+   "measured_and_released": 13,
+   "live_after": 135,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 32,
+   "operation": "region 64",
+   "live_before": 135,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 135,
+   "CZ_count": 13,
+   "measured_and_released": 17,
+   "live_after": 118,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 33,
+   "operation": "region 65",
+   "live_before": 118,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 118,
+   "CZ_count": 22,
+   "measured_and_released": 36,
+   "live_after": 82,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 34,
+   "operation": "release",
+   "live_before": 82,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 82,
+   "CZ_count": 0,
+   "measured_and_released": 41,
+   "live_after": 41,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 35,
+   "operation": "region 0",
+   "live_before": 41,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 89,
+   "CZ_count": 72,
+   "measured_and_released": 20,
+   "live_after": 69,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 36,
+   "operation": "region 1",
+   "live_before": 69,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 81,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 79,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 37,
+   "operation": "region 18",
+   "live_before": 79,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 79,
+   "CZ_count": 8,
+   "measured_and_released": 6,
+   "live_after": 73,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 38,
+   "operation": "region 2",
+   "live_before": 73,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 121,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 105,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 39,
+   "operation": "region 3",
+   "live_before": 105,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 117,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 115,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 40,
+   "operation": "region 19",
+   "live_before": 115,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 115,
+   "CZ_count": 8,
+   "measured_and_released": 6,
+   "live_after": 109,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 41,
+   "operation": "region 4",
+   "live_before": 109,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 121,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 119,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 42,
+   "operation": "region 5",
+   "live_before": 119,
+   "prepared": 2,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 121,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 121,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 43,
+   "operation": "region 20",
+   "live_before": 121,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 121,
+   "CZ_count": 2,
+   "measured_and_released": 2,
+   "live_after": 119,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 44,
+   "operation": "region 27",
+   "live_before": 119,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 119,
+   "CZ_count": 10,
+   "measured_and_released": 14,
+   "live_after": 105,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 45,
+   "operation": "region 30",
+   "live_before": 105,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 105,
+   "CZ_count": 10,
+   "measured_and_released": 14,
+   "live_after": 91,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 46,
+   "operation": "region 8",
+   "live_before": 91,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 139,
+   "CZ_count": 72,
+   "measured_and_released": 12,
+   "live_after": 127,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 47,
+   "operation": "region 9",
+   "live_before": 127,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 139,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 138,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 48,
+   "operation": "region 22",
+   "live_before": 138,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 138,
+   "CZ_count": 8,
+   "measured_and_released": 4,
+   "live_after": 134,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 49,
+   "operation": "region 10",
+   "live_before": 134,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 146,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 145,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 50,
+   "operation": "region 11",
+   "live_before": 145,
+   "prepared": 2,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 147,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 147,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 51,
+   "operation": "region 23",
+   "live_before": 147,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 147,
+   "CZ_count": 2,
+   "measured_and_released": 1,
+   "live_after": 146,
+   "peak_so_far": 148
+  },
+  {
+   "distance": 5,
+   "step": 52,
+   "operation": "region 14",
+   "live_before": 146,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 158,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 157,
+   "peak_so_far": 158
+  },
+  {
+   "distance": 5,
+   "step": 53,
+   "operation": "region 15",
+   "live_before": 157,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 161,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 161,
+   "peak_so_far": 161
+  },
+  {
+   "distance": 5,
+   "step": 54,
+   "operation": "region 25",
+   "live_before": 161,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 161,
+   "CZ_count": 2,
+   "measured_and_released": 0,
+   "live_after": 161,
+   "peak_so_far": 161
+  },
+  {
+   "distance": 5,
+   "step": 55,
+   "operation": "region 16",
+   "live_before": 161,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 165,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 165,
+   "peak_so_far": 165
+  },
+  {
+   "distance": 5,
+   "step": 56,
+   "operation": "region 17",
+   "live_before": 165,
+   "prepared": 1,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 166,
+   "CZ_count": 0,
+   "measured_and_released": 0,
+   "live_after": 166,
+   "peak_so_far": 166
+  },
+  {
+   "distance": 5,
+   "step": 57,
+   "operation": "region 26",
+   "live_before": 166,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 166,
+   "CZ_count": 1,
+   "measured_and_released": 0,
+   "live_after": 166,
+   "peak_so_far": 166
+  },
+  {
+   "distance": 5,
+   "step": 58,
+   "operation": "region 29",
+   "live_before": 166,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 166,
+   "CZ_count": 25,
+   "measured_and_released": 30,
+   "live_after": 136,
+   "peak_so_far": 166
+  },
+  {
+   "distance": 5,
+   "step": 59,
+   "operation": "region 6",
+   "live_before": 136,
+   "prepared": 48,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 184,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 168,
+   "peak_so_far": 184
+  },
+  {
+   "distance": 5,
+   "step": 60,
+   "operation": "region 7",
+   "live_before": 168,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 180,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 179,
+   "peak_so_far": 184
+  },
+  {
+   "distance": 5,
+   "step": 61,
+   "operation": "region 21",
+   "live_before": 179,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 179,
+   "CZ_count": 8,
+   "measured_and_released": 4,
+   "live_after": 175,
+   "peak_so_far": 184
+  },
+  {
+   "distance": 5,
+   "step": 62,
+   "operation": "region 12",
+   "live_before": 175,
+   "prepared": 12,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 187,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 185,
+   "peak_so_far": 187
+  },
+  {
+   "distance": 5,
+   "step": 63,
+   "operation": "region 13",
+   "live_before": 185,
+   "prepared": 4,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 189,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 189,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 64,
+   "operation": "region 24",
+   "live_before": 189,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 189,
+   "CZ_count": 2,
+   "measured_and_released": 0,
+   "live_after": 189,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 65,
+   "operation": "region 28",
+   "live_before": 189,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 189,
+   "CZ_count": 10,
+   "measured_and_released": 13,
+   "live_after": 176,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 66,
+   "operation": "region 31",
+   "live_before": 176,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 176,
+   "CZ_count": 13,
+   "measured_and_released": 17,
+   "live_after": 159,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 67,
+   "operation": "region 32",
+   "live_before": 159,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 159,
+   "CZ_count": 22,
+   "measured_and_released": 36,
+   "live_after": 123,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 68,
+   "operation": "attach",
+   "live_before": 123,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 123,
+   "CZ_count": 41,
+   "measured_and_released": 0,
+   "live_after": 123,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 69,
+   "operation": "release",
+   "live_before": 123,
+   "prepared": 0,
+   "first_plane": 0,
+   "last_plane": 4,
+   "live_during": 123,
+   "CZ_count": 0,
+   "measured_and_released": 41,
+   "live_after": 82,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 70,
+   "operation": "region 85",
+   "live_before": 82,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 130,
+   "CZ_count": 72,
+   "measured_and_released": 12,
+   "live_after": 118,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 71,
+   "operation": "region 86",
+   "live_before": 118,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 130,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 129,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 72,
+   "operation": "region 88",
+   "live_before": 129,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 141,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 140,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 73,
+   "operation": "region 89",
+   "live_before": 140,
+   "prepared": 4,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 144,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 144,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 74,
+   "operation": "region 92",
+   "live_before": 144,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 144,
+   "CZ_count": 20,
+   "measured_and_released": 22,
+   "live_after": 122,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 75,
+   "operation": "region 84",
+   "live_before": 122,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 170,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 154,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 76,
+   "operation": "region 87",
+   "live_before": 154,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 166,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 164,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 77,
+   "operation": "region 91",
+   "live_before": 164,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 164,
+   "CZ_count": 8,
+   "measured_and_released": 10,
+   "live_after": 154,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 78,
+   "operation": "region 94",
+   "live_before": 154,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 154,
+   "CZ_count": 10,
+   "measured_and_released": 13,
+   "live_after": 141,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 79,
+   "operation": "attach",
+   "live_before": 141,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 141,
+   "CZ_count": 18,
+   "measured_and_released": 0,
+   "live_after": 141,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 80,
+   "operation": "release",
+   "live_before": 141,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 141,
+   "CZ_count": 0,
+   "measured_and_released": 36,
+   "live_after": 105,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 81,
+   "operation": "region 81",
+   "live_before": 105,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 153,
+   "CZ_count": 72,
+   "measured_and_released": 20,
+   "live_after": 133,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 82,
+   "operation": "region 82",
+   "live_before": 133,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 181,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 165,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 83,
+   "operation": "region 83",
+   "live_before": 165,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 177,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 175,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 84,
+   "operation": "region 90",
+   "live_before": 175,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 175,
+   "CZ_count": 8,
+   "measured_and_released": 10,
+   "live_after": 165,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 85,
+   "operation": "region 93",
+   "live_before": 165,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 165,
+   "CZ_count": 8,
+   "measured_and_released": 10,
+   "live_after": 155,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 86,
+   "operation": "attach",
+   "live_before": 155,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 155,
+   "CZ_count": 36,
+   "measured_and_released": 0,
+   "live_after": 155,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 87,
+   "operation": "attach",
+   "live_before": 155,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 155,
+   "CZ_count": 5,
+   "measured_and_released": 0,
+   "live_after": 155,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 88,
+   "operation": "release",
+   "live_before": 155,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 155,
+   "CZ_count": 0,
+   "measured_and_released": 73,
+   "live_after": 82,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 89,
+   "operation": "region 70",
+   "live_before": 82,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 130,
+   "CZ_count": 72,
+   "measured_and_released": 12,
+   "live_after": 118,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 90,
+   "operation": "region 71",
+   "live_before": 118,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 130,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 129,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 91,
+   "operation": "region 73",
+   "live_before": 129,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 141,
+   "CZ_count": 12,
+   "measured_and_released": 1,
+   "live_after": 140,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 92,
+   "operation": "region 74",
+   "live_before": 140,
+   "prepared": 4,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 144,
+   "CZ_count": 3,
+   "measured_and_released": 0,
+   "live_after": 144,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 93,
+   "operation": "region 77",
+   "live_before": 144,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 144,
+   "CZ_count": 20,
+   "measured_and_released": 22,
+   "live_after": 122,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 94,
+   "operation": "region 69",
+   "live_before": 122,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 170,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 154,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 95,
+   "operation": "region 72",
+   "live_before": 154,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 166,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 164,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 96,
+   "operation": "region 76",
+   "live_before": 164,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 164,
+   "CZ_count": 8,
+   "measured_and_released": 10,
+   "live_after": 154,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 97,
+   "operation": "region 79",
+   "live_before": 154,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 154,
+   "CZ_count": 10,
+   "measured_and_released": 13,
+   "live_after": 141,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 98,
+   "operation": "attach",
+   "live_before": 141,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 141,
+   "CZ_count": 18,
+   "measured_and_released": 0,
+   "live_after": 141,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 99,
+   "operation": "release",
+   "live_before": 141,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 141,
+   "CZ_count": 0,
+   "measured_and_released": 36,
+   "live_after": 105,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 100,
+   "operation": "region 66",
+   "live_before": 105,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 153,
+   "CZ_count": 72,
+   "measured_and_released": 20,
+   "live_after": 133,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 101,
+   "operation": "region 67",
+   "live_before": 133,
+   "prepared": 48,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 181,
+   "CZ_count": 72,
+   "measured_and_released": 16,
+   "live_after": 165,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 102,
+   "operation": "region 68",
+   "live_before": 165,
+   "prepared": 12,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 177,
+   "CZ_count": 12,
+   "measured_and_released": 2,
+   "live_after": 175,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 103,
+   "operation": "region 75",
+   "live_before": 175,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 175,
+   "CZ_count": 8,
+   "measured_and_released": 10,
+   "live_after": 165,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 104,
+   "operation": "region 78",
+   "live_before": 165,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 165,
+   "CZ_count": 8,
+   "measured_and_released": 10,
+   "live_after": 155,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 105,
+   "operation": "attach",
+   "live_before": 155,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 155,
+   "CZ_count": 36,
+   "measured_and_released": 0,
+   "live_after": 155,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 106,
+   "operation": "attach",
+   "live_before": 155,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 155,
+   "CZ_count": 5,
+   "measured_and_released": 0,
+   "live_after": 155,
+   "peak_so_far": 189
+  },
+  {
+   "distance": 5,
+   "step": 107,
+   "operation": "release",
+   "live_before": 155,
+   "prepared": 0,
+   "first_plane": 4,
+   "last_plane": 8,
+   "live_during": 155,
+   "CZ_count": 0,
+   "measured_and_released": 73,
+   "live_after": 82,
+   "peak_so_far": 189
+  }
+ ],
+ "g": "CX",
+ "d": 5,
+ "p": 4,
+ "T": 9,
+ "hashes": [
+  [
+   "d991f5aa27eb5d08b78df4cb53862bd18b82e545373d5d3fb2789558076a94e1",
+   "5c64d183f6f5e190948d651aa5fded2dc41b28adf1729d91c6096fb703bb6f84",
+   "e6bd79d42964df44d5a3c38f3c6cfb6ea558a28f3ea5293e2eb64d1863d32483",
+   "c48e04b2e7b133be1378e9665c1ccf227ed9219c1ae1b99166233d0323408528",
+   "3ff12673cddd0975ed11b80c1f87d3b59b5b24920ebb7816f9e19fafbe7e98a1"
+  ],
+  [
+   "a0149b1d3ae86d162bfe1b930a7bc61694a776286aec61de5bd8b6b0b831507e",
+   "b80904ed696cd956963fb769ce8709ae9d221bf1f9fa984c80a03d4595db7712",
+   "38cc6111110703a8d9e3dbd5282a4dc1d033ce4e36951565682f2407e300a705",
+   "a19a0bc1d50246f26ece13313aad849b9def260c7a7cc4c1f22102aaef7c9a8d",
+   "8914b1076dc91b6d9f7c07e74a96a5e89dfc2dc3adf3f3ff25158f3c2550a2ce"
+  ]
+ ],
+ "validation": [
+  [
+   {
+    "name": "YZ-XY",
+    "checks": 460,
+    "used": 360,
+    "determined": 461,
+    "error": 2.220446049250313e-16,
+    "graphlike": 5
+   },
+   {
+    "name": "XI-XX",
+    "checks": 460,
+    "used": 180,
+    "determined": 461,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 5
+   },
+   {
+    "name": "IZ-ZZ",
+    "checks": 460,
+    "used": 180,
+    "determined": 461,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 5
+   },
+   {
+    "name": "ZI-ZI",
+    "checks": 440,
+    "used": 120,
+    "determined": 442,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 5
+   },
+   {
+    "name": "IX-IX",
+    "checks": 440,
+    "used": 120,
+    "determined": 442,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 5
+   }
+  ],
+  [
+   {
+    "name": "YZ-XY",
+    "checks": 966,
+    "used": 756,
+    "determined": 967,
+    "error": 2.220446049250313e-16,
+    "graphlike": 7
+   },
+   {
+    "name": "XI-XX",
+    "checks": 966,
+    "used": 378,
+    "determined": 967,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 7
+   },
+   {
+    "name": "IZ-ZZ",
+    "checks": 966,
+    "used": 378,
+    "determined": 967,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 7
+   },
+   {
+    "name": "ZI-ZI",
+    "checks": 924,
+    "used": 252,
+    "determined": 926,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 7
+   },
+   {
+    "name": "IX-IX",
+    "checks": 924,
+    "used": 252,
+    "determined": 926,
+    "error": 3.3306690738754696e-16,
+    "graphlike": 7
+   }
+  ]
+ ],
+ "fixed": {
+  "ids": [
+   30,
+   31,
+   63,
+   64,
+   78,
+   79,
+   93,
+   94
+  ],
+  "active": [
+   30,
+   31,
+   63,
+   64,
+   78,
+   79,
+   93,
+   94
+  ],
+  "cuts": [
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    1,
+    0.2669508001479589
+   ],
+   [
+    1,
+    0.2669508001479589
+   ],
+   [
+    99999,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    1,
+    0.2669508001479589
+   ],
+   [
+    1,
+    0.2669508001479589
+   ],
+   [
+    99999,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    99999,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    99999,
+    1.0
+   ],
+   [
+    99999,
+    1.0
+   ]
+  ],
+  "order": [
+   64,
+   63,
+   31,
+   30,
+   94,
+   93,
+   79,
+   78
+  ],
+  "trace": [
+   {
+    "distance": 5,
+    "step": 1,
+    "operation": "region 41",
+    "live_before": 0,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 3,
+    "live_during": 48,
+    "CZ_count": 72,
+    "measured_and_released": 12,
+    "live_after": 36,
+    "peak_so_far": 48
+   },
+   {
+    "distance": 5,
+    "step": 2,
+    "operation": "region 42",
+    "live_before": 36,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 48,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 47,
+    "peak_so_far": 48
+   },
+   {
+    "distance": 5,
+    "step": 3,
+    "operation": "region 55",
+    "live_before": 47,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 47,
+    "CZ_count": 8,
+    "measured_and_released": 4,
+    "live_after": 43,
+    "peak_so_far": 48
+   },
+   {
+    "distance": 5,
+    "step": 4,
+    "operation": "region 43",
+    "live_before": 43,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 55,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 54,
+    "peak_so_far": 55
+   },
+   {
+    "distance": 5,
+    "step": 5,
+    "operation": "region 44",
+    "live_before": 54,
+    "prepared": 2,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 56,
+    "CZ_count": 0,
+    "measured_and_released": 0,
+    "live_after": 56,
+    "peak_so_far": 56
+   },
+   {
+    "distance": 5,
+    "step": 6,
+    "operation": "region 56",
+    "live_before": 56,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 56,
+    "CZ_count": 2,
+    "measured_and_released": 1,
+    "live_after": 55,
+    "peak_so_far": 56
+   },
+   {
+    "distance": 5,
+    "step": 7,
+    "operation": "region 47",
+    "live_before": 55,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 67,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 66,
+    "peak_so_far": 67
+   },
+   {
+    "distance": 5,
+    "step": 8,
+    "operation": "region 48",
+    "live_before": 66,
+    "prepared": 4,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 70,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 70,
+    "peak_so_far": 70
+   },
+   {
+    "distance": 5,
+    "step": 9,
+    "operation": "region 58",
+    "live_before": 70,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 70,
+    "CZ_count": 2,
+    "measured_and_released": 0,
+    "live_after": 70,
+    "peak_so_far": 70
+   },
+   {
+    "distance": 5,
+    "step": 10,
+    "operation": "region 49",
+    "live_before": 70,
+    "prepared": 4,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 74,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 74,
+    "peak_so_far": 74
+   },
+   {
+    "distance": 5,
+    "step": 11,
+    "operation": "region 50",
+    "live_before": 74,
+    "prepared": 1,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 75,
+    "CZ_count": 0,
+    "measured_and_released": 0,
+    "live_after": 75,
+    "peak_so_far": 75
+   },
+   {
+    "distance": 5,
+    "step": 12,
+    "operation": "region 59",
+    "live_before": 75,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 75,
+    "CZ_count": 1,
+    "measured_and_released": 0,
+    "live_after": 75,
+    "peak_so_far": 75
+   },
+   {
+    "distance": 5,
+    "step": 13,
+    "operation": "region 62",
+    "live_before": 75,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 75,
+    "CZ_count": 25,
+    "measured_and_released": 30,
+    "live_after": 45,
+    "peak_so_far": 75
+   },
+   {
+    "distance": 5,
+    "step": 14,
+    "operation": "region 39",
+    "live_before": 45,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 93,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 77,
+    "peak_so_far": 93
+   },
+   {
+    "distance": 5,
+    "step": 15,
+    "operation": "region 40",
+    "live_before": 77,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 89,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 88,
+    "peak_so_far": 93
+   },
+   {
+    "distance": 5,
+    "step": 16,
+    "operation": "region 54",
+    "live_before": 88,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 88,
+    "CZ_count": 8,
+    "measured_and_released": 4,
+    "live_after": 84,
+    "peak_so_far": 93
+   },
+   {
+    "distance": 5,
+    "step": 17,
+    "operation": "region 45",
+    "live_before": 84,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 96,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 94,
+    "peak_so_far": 96
+   },
+   {
+    "distance": 5,
+    "step": 18,
+    "operation": "region 46",
+    "live_before": 94,
+    "prepared": 4,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 98,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 98,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 19,
+    "operation": "region 57",
+    "live_before": 98,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 98,
+    "CZ_count": 2,
+    "measured_and_released": 0,
+    "live_after": 98,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 20,
+    "operation": "region 61",
+    "live_before": 98,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 98,
+    "CZ_count": 10,
+    "measured_and_released": 13,
+    "live_after": 85,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 21,
+    "operation": "region 64",
+    "live_before": 85,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 85,
+    "CZ_count": 13,
+    "measured_and_released": 17,
+    "live_after": 68,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 22,
+    "operation": "release",
+    "live_before": 68,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 68,
+    "CZ_count": 0,
+    "measured_and_released": 23,
+    "live_after": 45,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 23,
+    "operation": "region 33",
+    "live_before": 45,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 93,
+    "CZ_count": 72,
+    "measured_and_released": 20,
+    "live_after": 73,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 24,
+    "operation": "region 34",
+    "live_before": 73,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 85,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 83,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 25,
+    "operation": "region 51",
+    "live_before": 83,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 83,
+    "CZ_count": 8,
+    "measured_and_released": 6,
+    "live_after": 77,
+    "peak_so_far": 98
+   },
+   {
+    "distance": 5,
+    "step": 26,
+    "operation": "region 35",
+    "live_before": 77,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 125,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 109,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 27,
+    "operation": "region 36",
+    "live_before": 109,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 121,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 119,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 28,
+    "operation": "region 52",
+    "live_before": 119,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 119,
+    "CZ_count": 8,
+    "measured_and_released": 6,
+    "live_after": 113,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 29,
+    "operation": "region 37",
+    "live_before": 113,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 125,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 123,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 30,
+    "operation": "region 38",
+    "live_before": 123,
+    "prepared": 2,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 125,
+    "CZ_count": 0,
+    "measured_and_released": 0,
+    "live_after": 125,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 31,
+    "operation": "region 53",
+    "live_before": 125,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 125,
+    "CZ_count": 2,
+    "measured_and_released": 2,
+    "live_after": 123,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 32,
+    "operation": "region 60",
+    "live_before": 123,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 123,
+    "CZ_count": 10,
+    "measured_and_released": 14,
+    "live_after": 109,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 33,
+    "operation": "region 63",
+    "live_before": 109,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 109,
+    "CZ_count": 10,
+    "measured_and_released": 14,
+    "live_after": 95,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 34,
+    "operation": "attach",
+    "live_before": 95,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 95,
+    "CZ_count": 22,
+    "measured_and_released": 0,
+    "live_after": 95,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 35,
+    "operation": "release",
+    "live_before": 95,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 95,
+    "CZ_count": 0,
+    "measured_and_released": 54,
+    "live_after": 41,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 36,
+    "operation": "region 8",
+    "live_before": 41,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 89,
+    "CZ_count": 72,
+    "measured_and_released": 12,
+    "live_after": 77,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 37,
+    "operation": "region 9",
+    "live_before": 77,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 89,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 88,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 38,
+    "operation": "region 22",
+    "live_before": 88,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 88,
+    "CZ_count": 8,
+    "measured_and_released": 4,
+    "live_after": 84,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 39,
+    "operation": "region 10",
+    "live_before": 84,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 96,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 95,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 40,
+    "operation": "region 11",
+    "live_before": 95,
+    "prepared": 2,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 97,
+    "CZ_count": 0,
+    "measured_and_released": 0,
+    "live_after": 97,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 41,
+    "operation": "region 23",
+    "live_before": 97,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 97,
+    "CZ_count": 2,
+    "measured_and_released": 1,
+    "live_after": 96,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 42,
+    "operation": "region 14",
+    "live_before": 96,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 108,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 107,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 43,
+    "operation": "region 15",
+    "live_before": 107,
+    "prepared": 4,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 111,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 111,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 44,
+    "operation": "region 25",
+    "live_before": 111,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 111,
+    "CZ_count": 2,
+    "measured_and_released": 0,
+    "live_after": 111,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 45,
+    "operation": "region 16",
+    "live_before": 111,
+    "prepared": 4,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 115,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 115,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 46,
+    "operation": "region 17",
+    "live_before": 115,
+    "prepared": 1,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 116,
+    "CZ_count": 0,
+    "measured_and_released": 0,
+    "live_after": 116,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 47,
+    "operation": "region 26",
+    "live_before": 116,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 116,
+    "CZ_count": 1,
+    "measured_and_released": 0,
+    "live_after": 116,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 48,
+    "operation": "region 29",
+    "live_before": 116,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 116,
+    "CZ_count": 25,
+    "measured_and_released": 30,
+    "live_after": 86,
+    "peak_so_far": 125
+   },
+   {
+    "distance": 5,
+    "step": 49,
+    "operation": "region 6",
+    "live_before": 86,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 134,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 118,
+    "peak_so_far": 134
+   },
+   {
+    "distance": 5,
+    "step": 50,
+    "operation": "region 7",
+    "live_before": 118,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 130,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 129,
+    "peak_so_far": 134
+   },
+   {
+    "distance": 5,
+    "step": 51,
+    "operation": "region 21",
+    "live_before": 129,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 129,
+    "CZ_count": 8,
+    "measured_and_released": 4,
+    "live_after": 125,
+    "peak_so_far": 134
+   },
+   {
+    "distance": 5,
+    "step": 52,
+    "operation": "region 12",
+    "live_before": 125,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 137,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 135,
+    "peak_so_far": 137
+   },
+   {
+    "distance": 5,
+    "step": 53,
+    "operation": "region 13",
+    "live_before": 135,
+    "prepared": 4,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 139,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 139,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 54,
+    "operation": "region 24",
+    "live_before": 139,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 139,
+    "CZ_count": 2,
+    "measured_and_released": 0,
+    "live_after": 139,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 55,
+    "operation": "region 28",
+    "live_before": 139,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 139,
+    "CZ_count": 10,
+    "measured_and_released": 13,
+    "live_after": 126,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 56,
+    "operation": "region 31",
+    "live_before": 126,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 126,
+    "CZ_count": 13,
+    "measured_and_released": 17,
+    "live_after": 109,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 57,
+    "operation": "attach",
+    "live_before": 109,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 109,
+    "CZ_count": 23,
+    "measured_and_released": 0,
+    "live_after": 109,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 58,
+    "operation": "release",
+    "live_before": 109,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 109,
+    "CZ_count": 0,
+    "measured_and_released": 23,
+    "live_after": 86,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 59,
+    "operation": "region 0",
+    "live_before": 86,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 134,
+    "CZ_count": 72,
+    "measured_and_released": 20,
+    "live_after": 114,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 60,
+    "operation": "region 1",
+    "live_before": 114,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 126,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 124,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 61,
+    "operation": "region 18",
+    "live_before": 124,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 124,
+    "CZ_count": 8,
+    "measured_and_released": 6,
+    "live_after": 118,
+    "peak_so_far": 139
+   },
+   {
+    "distance": 5,
+    "step": 62,
+    "operation": "region 2",
+    "live_before": 118,
+    "prepared": 48,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 166,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 150,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 63,
+    "operation": "region 3",
+    "live_before": 150,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 162,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 160,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 64,
+    "operation": "region 19",
+    "live_before": 160,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 160,
+    "CZ_count": 8,
+    "measured_and_released": 6,
+    "live_after": 154,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 65,
+    "operation": "region 4",
+    "live_before": 154,
+    "prepared": 12,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 166,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 164,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 66,
+    "operation": "region 5",
+    "live_before": 164,
+    "prepared": 2,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 166,
+    "CZ_count": 0,
+    "measured_and_released": 0,
+    "live_after": 166,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 67,
+    "operation": "region 20",
+    "live_before": 166,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 166,
+    "CZ_count": 2,
+    "measured_and_released": 2,
+    "live_after": 164,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 68,
+    "operation": "region 27",
+    "live_before": 164,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 164,
+    "CZ_count": 10,
+    "measured_and_released": 14,
+    "live_after": 150,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 69,
+    "operation": "region 30",
+    "live_before": 150,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 150,
+    "CZ_count": 10,
+    "measured_and_released": 14,
+    "live_after": 136,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 70,
+    "operation": "attach",
+    "live_before": 136,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 136,
+    "CZ_count": 36,
+    "measured_and_released": 0,
+    "live_after": 136,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 71,
+    "operation": "attach",
+    "live_before": 136,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 136,
+    "CZ_count": 4,
+    "measured_and_released": 0,
+    "live_after": 136,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 72,
+    "operation": "release",
+    "live_before": 136,
+    "prepared": 0,
+    "first_plane": 0,
+    "last_plane": 4,
+    "live_during": 136,
+    "CZ_count": 0,
+    "measured_and_released": 54,
+    "live_after": 82,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 73,
+    "operation": "region 85",
+    "live_before": 82,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 130,
+    "CZ_count": 72,
+    "measured_and_released": 12,
+    "live_after": 118,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 74,
+    "operation": "region 86",
+    "live_before": 118,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 130,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 129,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 75,
+    "operation": "region 88",
+    "live_before": 129,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 141,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 140,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 76,
+    "operation": "region 89",
+    "live_before": 140,
+    "prepared": 4,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 144,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 144,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 77,
+    "operation": "region 92",
+    "live_before": 144,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 144,
+    "CZ_count": 20,
+    "measured_and_released": 22,
+    "live_after": 122,
+    "peak_so_far": 166
+   },
+   {
+    "distance": 5,
+    "step": 78,
+    "operation": "region 84",
+    "live_before": 122,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 170,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 154,
+    "peak_so_far": 170
+   },
+   {
+    "distance": 5,
+    "step": 79,
+    "operation": "region 87",
+    "live_before": 154,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 166,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 164,
+    "peak_so_far": 170
+   },
+   {
+    "distance": 5,
+    "step": 80,
+    "operation": "region 91",
+    "live_before": 164,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 164,
+    "CZ_count": 8,
+    "measured_and_released": 10,
+    "live_after": 154,
+    "peak_so_far": 170
+   },
+   {
+    "distance": 5,
+    "step": 81,
+    "operation": "region 94",
+    "live_before": 154,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 154,
+    "CZ_count": 10,
+    "measured_and_released": 13,
+    "live_after": 141,
+    "peak_so_far": 170
+   },
+   {
+    "distance": 5,
+    "step": 82,
+    "operation": "attach",
+    "live_before": 141,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 141,
+    "CZ_count": 18,
+    "measured_and_released": 0,
+    "live_after": 141,
+    "peak_so_far": 170
+   },
+   {
+    "distance": 5,
+    "step": 83,
+    "operation": "release",
+    "live_before": 141,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 141,
+    "CZ_count": 0,
+    "measured_and_released": 36,
+    "live_after": 105,
+    "peak_so_far": 170
+   },
+   {
+    "distance": 5,
+    "step": 84,
+    "operation": "region 81",
+    "live_before": 105,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 153,
+    "CZ_count": 72,
+    "measured_and_released": 20,
+    "live_after": 133,
+    "peak_so_far": 170
+   },
+   {
+    "distance": 5,
+    "step": 85,
+    "operation": "region 82",
+    "live_before": 133,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 181,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 165,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 86,
+    "operation": "region 83",
+    "live_before": 165,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 177,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 175,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 87,
+    "operation": "region 90",
+    "live_before": 175,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 175,
+    "CZ_count": 8,
+    "measured_and_released": 10,
+    "live_after": 165,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 88,
+    "operation": "region 93",
+    "live_before": 165,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 165,
+    "CZ_count": 8,
+    "measured_and_released": 10,
+    "live_after": 155,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 89,
+    "operation": "attach",
+    "live_before": 155,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 155,
+    "CZ_count": 36,
+    "measured_and_released": 0,
+    "live_after": 155,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 90,
+    "operation": "attach",
+    "live_before": 155,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 155,
+    "CZ_count": 5,
+    "measured_and_released": 0,
+    "live_after": 155,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 91,
+    "operation": "release",
+    "live_before": 155,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 155,
+    "CZ_count": 0,
+    "measured_and_released": 73,
+    "live_after": 82,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 92,
+    "operation": "region 70",
+    "live_before": 82,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 130,
+    "CZ_count": 72,
+    "measured_and_released": 12,
+    "live_after": 118,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 93,
+    "operation": "region 71",
+    "live_before": 118,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 130,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 129,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 94,
+    "operation": "region 73",
+    "live_before": 129,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 141,
+    "CZ_count": 12,
+    "measured_and_released": 1,
+    "live_after": 140,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 95,
+    "operation": "region 74",
+    "live_before": 140,
+    "prepared": 4,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 144,
+    "CZ_count": 3,
+    "measured_and_released": 0,
+    "live_after": 144,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 96,
+    "operation": "region 77",
+    "live_before": 144,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 144,
+    "CZ_count": 20,
+    "measured_and_released": 22,
+    "live_after": 122,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 97,
+    "operation": "region 69",
+    "live_before": 122,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 170,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 154,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 98,
+    "operation": "region 72",
+    "live_before": 154,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 166,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 164,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 99,
+    "operation": "region 76",
+    "live_before": 164,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 164,
+    "CZ_count": 8,
+    "measured_and_released": 10,
+    "live_after": 154,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 100,
+    "operation": "region 79",
+    "live_before": 154,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 154,
+    "CZ_count": 10,
+    "measured_and_released": 13,
+    "live_after": 141,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 101,
+    "operation": "attach",
+    "live_before": 141,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 141,
+    "CZ_count": 18,
+    "measured_and_released": 0,
+    "live_after": 141,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 102,
+    "operation": "release",
+    "live_before": 141,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 141,
+    "CZ_count": 0,
+    "measured_and_released": 36,
+    "live_after": 105,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 103,
+    "operation": "region 66",
+    "live_before": 105,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 153,
+    "CZ_count": 72,
+    "measured_and_released": 20,
+    "live_after": 133,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 104,
+    "operation": "region 67",
+    "live_before": 133,
+    "prepared": 48,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 181,
+    "CZ_count": 72,
+    "measured_and_released": 16,
+    "live_after": 165,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 105,
+    "operation": "region 68",
+    "live_before": 165,
+    "prepared": 12,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 177,
+    "CZ_count": 12,
+    "measured_and_released": 2,
+    "live_after": 175,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 106,
+    "operation": "region 75",
+    "live_before": 175,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 175,
+    "CZ_count": 8,
+    "measured_and_released": 10,
+    "live_after": 165,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 107,
+    "operation": "region 78",
+    "live_before": 165,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 165,
+    "CZ_count": 8,
+    "measured_and_released": 10,
+    "live_after": 155,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 108,
+    "operation": "attach",
+    "live_before": 155,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 155,
+    "CZ_count": 36,
+    "measured_and_released": 0,
+    "live_after": 155,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 109,
+    "operation": "attach",
+    "live_before": 155,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 155,
+    "CZ_count": 5,
+    "measured_and_released": 0,
+    "live_after": 155,
+    "peak_so_far": 181
+   },
+   {
+    "distance": 5,
+    "step": 110,
+    "operation": "release",
+    "live_before": 155,
+    "prepared": 0,
+    "first_plane": 4,
+    "last_plane": 8,
+    "live_during": 155,
+    "CZ_count": 0,
+    "measured_and_released": 73,
+    "live_after": 82,
+    "peak_so_far": 181
+   }
+  ],
+  "peak": 181,
+  "root_costs": [
+   257.45286561575796,
+   373.102134384242,
+   257.45286561575796,
+   373.102134384242,
+   181.44909561495152,
+   260.7079134809018,
+   181.44909561495152,
+   260.7079134809018
+  ],
+  "history": [
+   {
+    "expected": 2145.4240181917066,
+    "checks": 156
+   }
+  ],
+  "cost_histogram": [],
+  "status": "unique"
+ },
+ "smoke": [
+  "b5ecd22360b10cf5a449c626300424384261590954f6b1d98a490e976f1777d8",
+  "c3b852bac274721eccbc480107efd1d83ed8641896e43c8b2eabfb6bfcb5fa05",
+  "adf38bac293364f92cb44736258fc0f6cffef3ca3f57aaecd51f9fa1c1c8a4b5"
+ ]
+}

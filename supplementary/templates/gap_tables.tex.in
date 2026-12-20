@@ -1,0 +1,250 @@
+\clearpage
+\hypertarget{gap-methods}{}
+\section*{Implementation and statistical methods for gap-based post-selection}
+
+\noindent\textbf{Matching on open boundaries.}
+For each logical direction, we place the two terminals at opposite lateral boundaries of the region along that direction.
+For complete syndromes, one can reweight the matching graph using information from the other syndrome sector~\cite{gidney2025yoked,dentelski2026soft}.
+We use marginal error probabilities for the selection weights and the same correlated matching decoder for every final readout.
+
+\medskip\noindent\textbf{Partial-gap approximation.}
+We initialize the unknown syndrome bits using the parities of the endpoints of the open matching.
+For each completion, we find a path between the terminals in the symmetric difference of the two minimum-weight solutions.
+For each internal vertex of this path, we consider
+all unmeasured syndrome checks of the same type
+with the same spatial coordinates $(x,y)$.
+We flip one candidate bit at a time, retaining
+only moves that do not increase $\max_b W_b(c)$,
+up to a maximum depth of three.
+We flip one bit at a time and follow only moves that do not increase $\max_b W_b(c)$, to a maximum depth of three.
+The set $\mathcal C$ in Appendix~F contains the completions visited in this search.
+
+\medskip\noindent\textbf{Local acceptance.}
+At each test with an adjustable threshold, we enumerate the patterns of newly available checks conditional on all previous tests in that region passing.
+We give the empty pattern priority and rank the others by increasing $\log(e^{-g_X}+e^{-g_Z})$, rounded to nine decimal places.
+We randomize acceptance at the cutoff. At $d=5$, $p=0.3\%$ and $T=6,8,10,11$, all three criteria give identical decisions.
+
+\medskip\noindent\textbf{Whole-segment acceptance.}
+The schedule satisfies the peak constraint for all 36 configurations with $4\le T\le7$ and the nine with $d=5$ and $9\le T\le11$.
+For each attempt at preparing segment $j$, we rank the candidate against 63 fresh, independent reference scores.
+We round to five decimal places and break ties uniformly.
+For $a_j=B_j/Q_j$, we accept the best $\lfloor64a_j\rfloor$ ranks and the next rank with probability $64a_j-\lfloor64a_j\rfloor$.
+The candidate's rank is uniform by exchangeability, giving acceptance probability $a_j$.
+This guarantee relies on matching the physical noise distribution and drawing fresh references for each retry.
+
+\medskip\noindent\textbf{Sampling.}
+We fixed sample sizes using preliminary variance estimates and used independent confirmation data for all reported LERs.
+Across 72 configurations, we sampled $922{,}050{,}000$ accepted memories per hierarchical policy, sharing draws across policies and basis tests.
+For whole segments, independent streams supplied $141{,}875{,}000$ unselected proposals at distance $d$ and $7{,}144$ reference groups with 63 scores per segment, requiring $542{,}808$ synthetic segment draws.
+
+\medskip\noindent\textbf{Estimating the segment LER.}
+Let $L_j$ and $E_j$ count reference scores strictly better than and tied with the candidate score, respectively.
+Averaging over tie breaking gives the acceptance probability for that candidate and reference group,
+\begin{equation}
+ w_j=\min\!\left\{1,\max\!\left\{0,\frac{64a_j-L_j}{1+E_j}\right\}\right\}.
+\end{equation}
+With failure indicators $F_X,F_Z$, we average $\tfrac12(F_X+F_Z)\prod_j(w_j/a_j)$ over proposals and reference groups.
+Proposals with no failures contribute zero and remain in the denominator.
+We can therefore skip their scoring in the simulation. A physical controller must score every attempt.
+
+\medskip\noindent\textbf{Uncertainty.}
+For paired means $x,y$, we subtract $2\,\widehat{\mathrm{Cov}}(x,y)/(xy)$ inside the square root in Eq.~(\ref{eq:width}).
+The segment and hierarchical samples are independent.
+For the segment estimates, we compute the sample variance of the proposal means and divide by the number of proposals.
+We add the analogous term for the reference groups. This conservative estimate counts the interaction twice.
+We report approximate pointwise $95\%$ intervals and apply Holm's correction~\cite{holm1979simple} to two-sided tests separately for the 144 local and 90 segment comparisons.
+Both margins are within five percentage points for 228 of 234 comparisons, including eight exact equalities. The largest margin is 5.40 points.
+All upper $95\%$ limits on the mean preparation costs of the hierarchical policies satisfy the budgets.
+
+\medskip\noindent\textbf{Timing protocol.}
+We measured single-process CPU time on an Intel Xeon Platinum 8573C shared with simulation jobs.
+For each local policy and configuration, a compiled controller replayed three independent traces of 2,048 accepted memories using packed syndromes and random tie draws.
+We timed traversal and table queries and verified preparation totals.
+For whole segments we timed Python and PyMatching on 128 proposals at $d=5$ and 64 otherwise, weighting by the expected number of attempts.
+The \hyperlink{gap-timing}{timing table} reports results with reference scores supplied and with all 63 references generated and scored at each attempt.
+\clearpage\hypertarget{gap-record}{}\section*{Memory post-selection with gap scores}
+\noindent\textbf{Independent confirmation.} The local score comparison reports $100(1-\mathcal L_{\rm local\,gap}/\mathcal L_{\rm local\,count})$. For whole segments it is $100(1-\mathcal L_{\rm local\,count}/\mathcal L_{\rm segment\,gap})$. Positive reductions favor local gap-based HPS in the first comparison and local syndrome counting in the second. The two scores share a counting reference. See Appendix~F for budget matching and the \hyperlink{gap-methods}{statistical methods} for the intervals.
+\subsection*{Table S14. Error reductions and uncertainty}
+\noindent Medians and ranges (\%) exclude identical policies ($\equiv$). The $+$, $-$ and $?$ columns count pointwise 95\% intervals above, below and containing zero. Holm counts positive results after correction at 5\% in each family. No negative result survives correction. The last column counts intervals with both margins within five percentage points, including exact equalities.
+\par\medskip\begingroup\centering\fontsize{9}{12}\selectfont
+\setlength{\tabcolsep}{1.6pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}\toprule
+Score & Settings & Median & Range & $+$ & $-$ & ? & $\equiv$ & Holm & Within 5 pp\\\midrule
+\multicolumn{10}{@{}l}{\emph{Local counting relative to a whole-segment gap test}}\\
+@@S14@@
+@@S14@@
+\midrule
+\multicolumn{10}{@{}l}{\emph{Local gap test relative to local counting}}\\
+@@S14@@
+@@S14@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The single interval favoring counting over a local frozen gap occurs at $d=7$, $T=4$, $p=0.3\%$. An unresolved comparison does not establish equivalence. The 27 settings outside the segment peak limit remain in the local comparison.
+\hypertarget{gap-timing}{}\subsection*{Table S15. Local HPS timing per accepted memory}
+\noindent Entries give the median across settings with the range in brackets. Tables S15 and S16 cover 72 local and 45 whole-segment configurations, respectively. Online times include all retries. Setup is the additional cost of the local gap tables per setting, excluding calibration common to all scores. A dash means no gap computation. See Appendix~F\,3.
+\par\medskip\begingroup\centering\fontsize{9}{12}\selectfont
+\setlength{\tabcolsep}{1.6pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+Local score & Online time ($\mu$s) & Offline gap setup (s)\\\midrule
+@@S15@@
+@@S15@@
+@@S15@@
+\bottomrule\end{tabular*}\par\endgroup
+\subsection*{Table S16. Whole-segment timing per accepted memory}
+\par\medskip\begingroup\centering\fontsize{9}{12}\selectfont
+\setlength{\tabcolsep}{1.6pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+Segment score & References supplied (ms) & Fresh references included (ms)\\\midrule
+@@S16@@
+@@S16@@
+@@S16@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent For a segment, supplying the reference scores in advance leaves one candidate score and the rank calculation online. The last column adds the cost of generating and scoring 63 independent synthetic records for every physical attempt. The compiled count and matching implementations differ. These times cannot be interpreted as a universal speed ratio.
+\par\medskip\noindent\textbf{Timing sensitivity.}
+At $d=5$, $T=11$, $p=0.4\%$, the timing benchmark used a different schedule from the LER comparison. Excluding this configuration leaves the three local online medians unchanged to two decimal places. Median setup times become $0.08$ and $10.35$ seconds. With references supplied, the segment gap medians become $0.63$ and $20.26$ milliseconds.
+\clearpage
+\section*{Table S17. Local scores at fixed retry locations, 4 to 7 layers}
+\noindent $N$ is the number of accepted memories in millions per policy. The three rates are mean logical failures per million for count ($C$), frozen gap ($F$) and approximate partial gap ($P$). Reductions (\%) are relative to local counting, with pointwise 95\% intervals. A star marks a difference surviving Holm correction over 144 comparisons. The symbol $\equiv$ denotes identical policies. Preparations give the observed means including retries in the order $C/F/P$, rounded to the nearest qubit, followed by the budget. All three policies have the same peak.
+\par\medskip\begingroup\centering\fontsize{9}{12.7}\selectfont
+\setlength{\tabcolsep}{1.6pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrrrrrr@{}}\toprule
+$T$ & $p$ (\%) & $d$ & $N$ & $C$ & $F$ & $P$ & Frozen vs $C$ & Partial vs $C$ & Preps & Limit & Peak/cap\\\midrule
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+\midrule
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+\midrule
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+\midrule
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+@@S17@@
+\bottomrule\end{tabular*}\par\endgroup
+\clearpage
+\section*{Table S18. Local scores at fixed retry locations, 8 to 11 layers}
+\noindent $N$ is the number of accepted memories in millions per policy. The three rates are mean logical failures per million for count ($C$), frozen gap ($F$) and approximate partial gap ($P$). Reductions (\%) are relative to local counting, with pointwise 95\% intervals. A star marks a difference surviving Holm correction over 144 comparisons. The symbol $\equiv$ denotes identical policies. Preparations give the observed means including retries in the order $C/F/P$, rounded to the nearest qubit, followed by the budget. All three policies have the same peak.
+\par\medskip\begingroup\centering\fontsize{9}{12.7}\selectfont
+\setlength{\tabcolsep}{1.6pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrrrrrr@{}}\toprule
+$T$ & $p$ (\%) & $d$ & $N$ & $C$ & $F$ & $P$ & Frozen vs $C$ & Partial vs $C$ & Preps & Limit & Peak/cap\\\midrule
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+\midrule
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+\midrule
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+\midrule
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+@@S18@@
+\bottomrule\end{tabular*}\par\endgroup
+\clearpage
+\section*{Table S19. Local counting relative to whole-segment gap tests}
+\noindent The 45 feasible settings below use the same local count rates as the preceding two tables. $N$ counts unselected proposals in millions and $G$ counts independent reference groups. The segment peak is paired with its limit. Rates per million come from weighted proposals, with columns for segment count ($C$), frozen gap ($F$) and approximate partial gap ($P$). Segment count is a descriptive control. The last columns give the reduction (\%) for local counting relative to each segment gap and the pointwise 95\% interval. All 90 remain significant after Holm correction.
+\par\medskip\begingroup\centering\fontsize{9}{10.4}\selectfont
+\setlength{\tabcolsep}{1.6pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrrrrr@{}}\toprule
+$T$ & $p$ (\%) & $d$ & $N$ & $G$ & Peak/cap & $C$ & $F$ & $P$ & vs frozen & vs partial\\\midrule
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+\midrule
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+\midrule
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+\midrule
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+@@S19@@
+\midrule
+@@S19@@
+@@S19@@
+@@S19@@
+\midrule
+@@S19@@
+@@S19@@
+@@S19@@
+\midrule
+@@S19@@
+@@S19@@
+@@S19@@
+\bottomrule\end{tabular*}\par\endgroup

@@ -1,0 +1,27 @@
+{
+ "available_gib": 1469.46,
+ "done": 2502,
+ "failed": 0,
+ "held": 0,
+ "outstanding": 0,
+ "rates": {
+  "3": {
+   "done": 525,
+   "running": 0,
+   "total": 525
+  },
+  "4": {
+   "done": 1005,
+   "running": 0,
+   "total": 1005
+  },
+  "5": {
+   "done": 972,
+   "running": 0,
+   "total": 972
+  }
+ },
+ "running": 0,
+ "seconds": 4653.2048366300005,
+ "total": 2502
+}

@@ -1,0 +1,337 @@
+\clearpage
+\hypertarget{circuit-sampling}{}
+\section*{Simulation and statistical methods for logical circuits}
+
+\noindent\textbf{Preparation budget.}
+For $n_{\rm p}$ patches and $T$ layers, we target
+$0.993\,n_{\rm p}Q(d+2,T)$ preparations under ordinary HPS.
+Observable-aware HPS preserves the total expected cost of ordinary HPS.
+We replay the assembly schedule across all patches to check the peak number of live qubits against the standard implementation at $d+2$.
+No measurement at an interpatch gate or an irreversible join can trigger a retry.
+
+\medskip\noindent\textbf{Random circuits.}
+We use the temporal boundaries of Appendix~D, circuit key 3084457171 and independent noise streams derived from key 3045599843.
+We verify the logical action of each compiled Clifford circuit using its stabilizer tableau, including the input and output frames.
+To identify the deterministic parities, we propagate all products of the input stabilizers and retain those compatible with the measurement basis.
+Starting with the target, we extract independent binary parity masks and their signs.
+Of the 160 circuits, 51, 69, 29, eight and three have one, two, three, four and five independent parities, respectively.
+With one parity, the two allocations compared for the joint readout coincide and share their samples.
+We verify the ideal probabilities against state vectors and check all 32 possible patterns of output bit flips for each circuit.
+
+\medskip\noindent\textbf{Joint decoding.}
+Let $H_{\rm out}$ contain the independent parity masks as rows and $b$ their ideal sign bits.
+For each row we run correlated MWPM on the corresponding subset of the common detector record.
+The vector $\hat e$ of predicted sign errors depends only on the syndrome.
+For each prediction we fix a correction $t(\hat e)$ satisfying $H_{\rm out}t(\hat e)=\hat e$ over $\mathbb F_2$.
+Such a correction exists because the rows are independent.
+The noisy string $y$ passes the joint test if $H_{\rm out}y\oplus\hat e=b$.
+The total variation identity in Appendix~E of the paper holds for the underlying distribution of each circuit.
+If selection or decoding biased the ideal random outcomes within the allowed set, the failure probability would in general give only a lower bound on the total variation distance.
+
+\medskip\noindent\textbf{Injection and teleportation.}
+Both tests use an interpatch gate on the fifth layer.
+For injection the input is $T^\dagger\ket{+}\otimes T\ket{+}$.
+In the local frames, $ZX,XZ,YZ$ propagate to $IX,XI,YI$, respectively, giving the flag and the two possible readouts.
+For teleportation, $XI,ZX$ propagate to $XZ,IX$, respectively.
+We sample the corrected outcome conditional on the joint pattern of residual sign errors.
+We verify the conditional probabilities against ideal state vectors for all eight injection patterns and all four teleportation patterns.
+
+\medskip\noindent\textbf{Confidence intervals.}
+For each random-circuit setting we use the same $N=40$ circuit identities in each arm and independent noise draws. If $u_i,v_i$ are the observed failure fractions for circuit $i$, we estimate $r=\bar u/\bar v$ and use the interval in Supplementary Sec.~\ref{app:stats} with log half-width
+\begin{equation}
+ w=\frac{t_{0.975,39}}{\sqrt{40}}\,
+ \operatorname{sd}_{i}\!\left(\frac{u_i}{\bar u}-\frac{v_i}{\bar v}\right).
+\end{equation}
+Here $\operatorname{sd}$ is the sample standard deviation. Pairing by circuit accounts for variation in difficulty shared by the two arms. For the two supplied-state circuits we use independent binomial samples with $w=1.96\sqrt{\sum_j(1/F_j-1/n_j)}$, where $F_j$ of the $n_j$ draws in arm $j$ fail. We form direct policy intervals from the two selected arms, without comparing their separate intervals against the shared standard.
+
+We fixed the sample sizes before the reported runs, increasing the design estimates by 30\% and rounding up to batches of 2,048 draws. The five-qubit and supplied-state data comprise $788{,}219{,}904$ accepted draws including the secondary allocation, counting shared draws once. Both sides of the pointwise 95\% interval fall within five percentage points of the estimate for all 180 comparisons against the standard and 85 of the 90 direct comparisons. There is no adjustment for multiple comparisons. Circuit reuse across rates, distances and readouts makes the settings dependent.
+
+\clearpage
+\hypertarget{algorithm-record}{}
+\section*{Table S35. Logical circuits at \texorpdfstring{$p=0.3\%$}{p = 0.3\%}}
+\noindent $A$ is the standard implementation, $B$ ordinary HPS and $C$ observable-aware HPS. Error rates and reductions are percentages. Each random-circuit row gives the mean LER of 40 circuits at depth $L$. Injection and teleportation are fixed nine-layer tests. For $U/V$ we report $100(1-\widehat{\mathcal L}_U/\widehat{\mathcal L}_V)$ with a pointwise 95\% interval.
+\par\smallskip\begingroup\centering\small\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.36}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrrrrrrr@{}}\toprule
+Test & Pair & $L$ & LER $A$ & LER $B$ & LER $C$ & $B/A$ & $C/A$ & $C/B$\\\midrule
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+\midrule
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+@@S35@@
+\midrule
+@@S35@@
+@@S35@@
+@@S35@@
+\midrule
+@@S35@@
+@@S35@@
+@@S35@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The last column uses ordinary HPS as its reference. A negative value in this column means that ordinary HPS has the lower estimated error rate. The estimates in the preceding two columns use the same standard implementation. See \hyperlink{circuit-sampling}{the statistical methods} for the interval construction.
+\clearpage\section*{Table S36. Sampling and resources at \texorpdfstring{$p=0.3\%$}{p = 0.3\%}}
+\noindent $A$ is the standard implementation, $B$ ordinary HPS and $C$ observable-aware HPS. Draws are per circuit and per arm. $B$ and $C$ have equal sample sizes. Failure counts sum over all 40 circuits in each random-circuit row or give the count for one fixed circuit. Each resource column gives the largest percentage of the corresponding reference across the circuits in that row. Preparations include retries. Peaks count simultaneously live qubits.
+\par\smallskip\begingroup\centering\small\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.36}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrrrrrrrrrr@{}}\toprule
+Test & Pair & $L$ & \multicolumn{2}{c}{Draws per circuit} & \multicolumn{3}{c}{Failures} & \multicolumn{2}{c}{Preps. (\%)} & \multicolumn{2}{c}{Peak (\%)}\\\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12} & & & $A$ & $B,C$ & $A$ & $B$ & $C$ & $B$ & $C$ & $B$ & $C$\\\midrule
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+\midrule
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+@@S36@@
+\midrule
+@@S36@@
+@@S36@@
+@@S36@@
+\midrule
+@@S36@@
+@@S36@@
+@@S36@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The largest observed mean and the largest peak can occur on different circuits. We check the upper 95\% endpoint of the mean preparation count and the scheduled peak separately for every circuit. All satisfy their respective bounds.
+\clearpage
+\section*{Table S37. Logical circuits at \texorpdfstring{$p=0.4\%$}{p = 0.4\%}}
+\noindent $A$ is the standard implementation, $B$ ordinary HPS and $C$ observable-aware HPS. Error rates and reductions are percentages. Each random-circuit row gives the mean LER of 40 circuits at depth $L$. Injection and teleportation are fixed nine-layer tests. For $U/V$ we report $100(1-\widehat{\mathcal L}_U/\widehat{\mathcal L}_V)$ with a pointwise 95\% interval.
+\par\smallskip\begingroup\centering\small\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.36}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrrrrrrr@{}}\toprule
+Test & Pair & $L$ & LER $A$ & LER $B$ & LER $C$ & $B/A$ & $C/A$ & $C/B$\\\midrule
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+\midrule
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+@@S37@@
+\midrule
+@@S37@@
+@@S37@@
+@@S37@@
+\midrule
+@@S37@@
+@@S37@@
+@@S37@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The last column uses ordinary HPS as its reference. A negative value in this column means that ordinary HPS has the lower estimated error rate. The estimates in the preceding two columns use the same standard implementation. See \hyperlink{circuit-sampling}{the statistical methods} for the interval construction.
+\clearpage\section*{Table S38. Sampling and resources at \texorpdfstring{$p=0.4\%$}{p = 0.4\%}}
+\noindent $A$ is the standard implementation, $B$ ordinary HPS and $C$ observable-aware HPS. Draws are per circuit and per arm. $B$ and $C$ have equal sample sizes. Failure counts sum over all 40 circuits in each random-circuit row or give the count for one fixed circuit. Each resource column gives the largest percentage of the corresponding reference across the circuits in that row. Preparations include retries. Peaks count simultaneously live qubits.
+\par\smallskip\begingroup\centering\small\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.36}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrrrrrrrrrr@{}}\toprule
+Test & Pair & $L$ & \multicolumn{2}{c}{Draws per circuit} & \multicolumn{3}{c}{Failures} & \multicolumn{2}{c}{Preps. (\%)} & \multicolumn{2}{c}{Peak (\%)}\\\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12} & & & $A$ & $B,C$ & $A$ & $B$ & $C$ & $B$ & $C$ & $B$ & $C$\\\midrule
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+\midrule
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+@@S38@@
+\midrule
+@@S38@@
+@@S38@@
+@@S38@@
+\midrule
+@@S38@@
+@@S38@@
+@@S38@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The largest observed mean and the largest peak can occur on different circuits. We check the upper 95\% endpoint of the mean preparation count and the scheduled peak separately for every circuit. All satisfy their respective bounds.
+\clearpage
+\section*{Table S39. Logical circuits at \texorpdfstring{$p=0.5\%$}{p = 0.5\%}}
+\noindent $A$ is the standard implementation, $B$ ordinary HPS and $C$ observable-aware HPS. Error rates and reductions are percentages. Each random-circuit row gives the mean LER of 40 circuits at depth $L$. Injection and teleportation are fixed nine-layer tests. For $U/V$ we report $100(1-\widehat{\mathcal L}_U/\widehat{\mathcal L}_V)$ with a pointwise 95\% interval.
+\par\smallskip\begingroup\centering\small\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.36}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrrrrrrr@{}}\toprule
+Test & Pair & $L$ & LER $A$ & LER $B$ & LER $C$ & $B/A$ & $C/A$ & $C/B$\\\midrule
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+\midrule
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+@@S39@@
+\midrule
+@@S39@@
+@@S39@@
+@@S39@@
+\midrule
+@@S39@@
+@@S39@@
+@@S39@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The last column uses ordinary HPS as its reference. A negative value in this column means that ordinary HPS has the lower estimated error rate. The estimates in the preceding two columns use the same standard implementation. See \hyperlink{circuit-sampling}{the statistical methods} for the interval construction.
+\clearpage\section*{Table S40. Sampling and resources at \texorpdfstring{$p=0.5\%$}{p = 0.5\%}}
+\noindent $A$ is the standard implementation, $B$ ordinary HPS and $C$ observable-aware HPS. Draws are per circuit and per arm. $B$ and $C$ have equal sample sizes. Failure counts sum over all 40 circuits in each random-circuit row or give the count for one fixed circuit. Each resource column gives the largest percentage of the corresponding reference across the circuits in that row. Preparations include retries. Peaks count simultaneously live qubits.
+\par\smallskip\begingroup\centering\small\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.36}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrrrrrrrrrr@{}}\toprule
+Test & Pair & $L$ & \multicolumn{2}{c}{Draws per circuit} & \multicolumn{3}{c}{Failures} & \multicolumn{2}{c}{Preps. (\%)} & \multicolumn{2}{c}{Peak (\%)}\\\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12} & & & $A$ & $B,C$ & $A$ & $B$ & $C$ & $B$ & $C$ & $B$ & $C$\\\midrule
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+\midrule
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+@@S40@@
+\midrule
+@@S40@@
+@@S40@@
+@@S40@@
+\midrule
+@@S40@@
+@@S40@@
+@@S40@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent The largest observed mean and the largest peak can occur on different circuits. We check the upper 95\% endpoint of the mean preparation count and the scheduled peak separately for every circuit. All satisfy their respective bounds.
+\clearpage\hypertarget{algorithm-secondary}{}\section*{Table S41. Choice of observable and individual circuit comparisons}
+\noindent Each row concerns the same 40 five-qubit circuits. For each readout, the three counts give the number of circuits with a lower, equal or higher observed LER for observable-aware HPS than for ordinary HPS. These are point estimates. The last column compares two ways to prepare for the \emph{same joint readout}. The numerator uses the union of all compatible generators and the denominator uses only the designated target. The reduction in the mean probability of leaving the ideal support is in percent with a pointwise 95\% interval. When the joint readout has only one independent deterministic parity, the two allocation rules coincide and use the same draws.
+\par\smallskip\begingroup\centering\small\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.22}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrccr@{}}\toprule
+$p$ & Pair & $L$ & Target (lower / equal / higher) & Joint (lower / equal / higher) & Union vs.\ target\\\midrule
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+\midrule
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+\midrule
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+@@S41@@
+\bottomrule\end{tabular*}\par\endgroup
+\medskip\noindent For the target the totals are 1,437 lower, one equal and two higher. For the joint readout they are 1,388 lower, nine equal and 43 higher. Across the same 2,880 circuit and readout comparisons, both policies give lower observed error rates than the larger code in every case. The reuse of circuits across settings precludes interpreting these as 2,880 independent trials.

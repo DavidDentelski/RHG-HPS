@@ -1,0 +1,94 @@
+\clearpage
+\section*{Supplementary Material}\noindent\textbf{Hierarchical post-selection of resource states for the RHG lattice}\par\smallskip\noindent David Dentelski\par\medskip
+\newcounter{suppsection}
+\renewcommand{\thesuppsection}{S\arabic{suppsection}}
+\newcommand{\suppsection}[2]{%
+  \refstepcounter{suppsection}\label{#1}%
+  \subsection*{\thesuppsection. #2}}
+\suppsection{app:stats}{Simulation, calibration and statistical uncertainty}
+\setcounter{equation}{0}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\theHequation}{supp.\arabic{equation}}
+\noindent\textbf{Circuit-level noise.}
+Faults at distinct circuit locations are independent.
+Each preparation of $\ket{+}$ in the noisy region is followed by a $Z$ error with probability $p$.
+Each physical measurement in this region reports the opposite outcome with probability $p$.
+After each CZ gate in the noisy region, including those joining regions or successive segments,
+we apply the identity with probability $1-p$ and each of the 15 nonidentity two-qubit Pauli operators with probability $p/15$.
+The ideal exterior layers and their connections are noiseless. We assume ideal storage and qubit reuse.
+
+\medskip\noindent\textbf{Preparation budget.}
+For a standard implementation requiring $B$ qubit preparations, we calibrate ordinary HPS to a target of $0.993B$,
+including retries. For a single memory, $B=Q(d+2,T)$.
+The remaining $0.7\%$ of the budget allows for sampling fluctuations in the measured mean.
+Saturation or a fixed first segment can leave part of the budget unused.
+The peak number of live qubits is constrained separately.
+
+\medskip\noindent\textbf{Memory error rates.}
+The sampling unit is one completed memory. Its $X$ and $Z$ tests share all noisy bulk faults. The \hyperlink{memory-basis}{basis-resolved tables} report the counts for each implementation. Given $n$ draws, let $x,z$ be failure counts and $b$ the number failing both tests. Then
+\begin{align}
+ \widehat{\LER}&=(x+z)/(2n),\\
+ s^2&=\frac{(x+z+2b)/4-n\widehat{\LER}^2}{n(n-1)} .
+\end{align}
+The term in $b$ retains the covariance of the two tests. Here $s$ estimates the standard error of the mean. For $r=\widehat{\LER}_{\mathrm{HPS}}/\widehat{\LER}_{\mathrm{Std}}$ set
+\begin{equation}
+ \label{eq:width}
+ w=1.96\sqrt{\sum_{a\in\{\mathrm{HPS},\mathrm{Std}\}}s_a^2/\widehat{\LER}_a^2}.
+\end{equation}
+The reported interval for the percentage reduction is $[100(1-re^w),100(1-re^{-w})]$. To report a confidence interval, we require at least 25 draws in each arm on which at least one logical observable fails. Our precision target is at most five percentage points on the larger side of the interval. Sample sizes vary with anticipated failure rates. Some earlier arms were extended after interim inspection. These memory intervals are pointwise and do not correct for repeated looks, multiple comparisons or selection of a policy.
+
+For the five-layer $7\to9$ comparison at $p=0.3\%$, we observed $(4095,451)$ failures of the $(X,Z)$ tests in 90 million accepted HPS draws and $(3232,2072)$ in 85 million standard draws. For a single basis with $u$ failures the relative variance estimate is $(1/u-1/n)n/(n-1)$. The corresponding pointwise 95\% intervals for the reductions are $[-25.3,-14.3]\%$ for $X$ and $[77.2,81.4]\%$ for $Z$. The joint failure counts are $b=0$ for HPS and $b=1$ for the standard implementation. The interval for the paired mean reduction is $[15.8,22.2]\%$. A comparison between bases must account for their shared faults.
+
+For the absolute error rates in Fig.~12, we report the interval $\widehat{\LER}\exp(\pm1.96s/\widehat{\LER})$ for each arm. In Figs.~3 and~12, the shaded bands connect the pointwise limits at adjacent simulated values.
+
+We track both the sum and the sum of squares of preparations to estimate a 95\% normal interval for the mean. We check the upper endpoint against the standard preparation count. In the depth extension, independent expansion of circuit faults agrees with the Stim detector error models for both terminations to numerical precision. Replaying the schedules verifies each site's gate order and release time.
+
+\medskip\noindent\textbf{Sampling.} The 117 primary schedules and their thresholds were fixed before the final sampling run. We retained 71 original comparisons and four follow-ups with the same effective tests. We drew fresh selected samples at fixed sizes for the 33 settings with changed regions and the nine with changed tie probabilities alone. Each of these 42 settings reused its standard sample. We excluded the exploratory six-layer pilot. The primary grid thus contains 2,902,250,000 accepted HPS draws and 5,541,750,000 standard draws. Comparisons sharing samples are correlated. Because earlier results informed the rule, this grid is not an independent confirmation of the policy.
+
+\clearpage
+\suppsection{supp:tables}{Supplementary tables}
+\noindent
+\hyperlink{caps}{Setup (S1--S2)}\quad
+\hyperlink{memory-record}{Memory (S3--S6)}\quad
+\hyperlink{low-noise-20}{Low noise (S7--S8)}\quad
+\hyperlink{memory-basis}{Basis counts (S9--S13)}\quad
+\hyperlink{gap-record}{Gaps (S14--S19)}\par
+\noindent
+\hyperlink{gate-record}{Clifford gates (S20--S31)}\quad
+\hyperlink{six-record}{Tailored HPS (S32--S34)}\quad
+\hyperlink{algorithm-record}{Logical circuits (S35--S40)}\quad
+\hyperlink{algorithm-secondary}{Joint readout (S41)}
+\par\medskip
+\noindent\hypertarget{caps}{}\textbf{Table S1. Temporal boundaries.} Ideal exterior layers for the two memory tests in Appendix~A. Noisy layers run from $0$ through $T-1$ in both arms. Gate and circuit tests use the odd-duration row in each patch's local frame, with the $X_L$ extension also used for $Y_L$ (Appendix~D).
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+Duration & $X_L$ & $Z_L$\\
+\midrule
+@@S1@@
+@@S1@@
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\hypertarget{stages}{}\textbf{Table S2. Spatial assembly.} One four-layer segment at $d=9$. The final column counts all checks available at each stage, including those exposed at earlier stages.
+\begin{center}\small
+\begin{tabular}{clrr}\toprule
+Stage & Operation & Regions & Checks\\
+\midrule
+@@S2@@
+@@S2@@
+@@S2@@
+@@S2@@
+@@S2@@
+@@S2@@
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\hypertarget{memory-record}{}\textbf{Memory results.} Each draw tests both terminations. Paired entries list HPS at $d$ first and the standard implementation (Std) at $d+2$ second. Preparations are measured means rounded to the nearest qubit. Checks count the distinct syndrome bits that can affect acceptance. For \input{status} primary comparisons, both ends of the pointwise 95\% interval are within five percentage points of the estimate. The last five rows use earlier schedules with shared standard draws. Base stops at $y$ pairing. Prior denotes an earlier extension, reaching stages $(5,4)$ for $9\to11$. Figures~3 and~4 use the primary schedules. The \hyperlink{low-noise-20}{$0.20\%$} and \hyperlink{low-noise-25}{$0.25\%$} tables follow separately.
+\par
+\input{tables}
+\input{low_noise_tables}
+\input{gap_tables}
+\input{gate_tables}
+\input{tailored_tables}
+\input{algorithm_tables}
