@@ -22,6 +22,12 @@ All inputs for the figures and supplementary tables are in this repository. Once
 
 To generate a single figure, run `python reproduce.py --figure 6`, replacing 6 with any figure number below. To generate just the tables, run `python reproduce.py --tables`. The full build also writes `build/table_rows.json` and a standalone LaTeX project in `build/supplementary/`. To compile it, enter that directory and run `tectonic --untrusted main.tex`. A first build may need network access to fetch TeX packages. A compiled copy is included above.
 
+## Replay original simulations
+
+For a first comparison, run `python simulate.py memory --layers 4 --distance 5 --p 0.3 --shots 25000`. The standard memory should give two X failures and six Z failures. For a broader check, `python check_replay.py memory --workers 4` compares 367 archived checkpoints spanning every reported memory setting.
+
+The [simulation guide](SIMULATIONS.md) gives commands for all experiment families, including full runs, independent replications and the two Zenodo evidence archives. The selected-batch checks compare exact integer results. They do not rerun the full production sample.
+
 ## Figure index
 
 | Fig. | PDF in `build/figures/` | What it shows | Source in `analysis/` |

@@ -36,10 +36,59 @@ Append `--full` only when intending to run the production plan. Without it these
 
 The circuit groups form one data set. The first group supplies earlier 0.3% results for the two smaller distance pairs. The second supplies the remaining jobs. The two sampler versions preserve the original random streams. Gate order is shared in `experiments/circuits/gate_orders.zip`. The runner keeps the two magic-state protocols and five-qubit random circuits. To run a specific job, pass `--job N` with a zero-based index in the corresponding plan after that filter. Each short job samples one block per nonempty arm. The full group without an index also rebuilds its reports. Full jobs run sequentially on a local host.
 
-## Reproduction and uncertainty
+## Exact replay of selected production batches
 
-The paper values are reconstructed from the archived observations in `data/`. Resampling is a separate test. The 25,000-shot memory streams use the prefix and saturation master seeds 826194573 and 963157284, the low-noise d = 5 seed 584213907 and the seeds in the d = 7, 9 study files. The S/CX block runner defaults to 1467226073. The compiled studies carry plan-specific seeds in the experiment directories or circuit plans. The retained batch files preserve the original checkpoints and seed metadata where available.
+Run these commands in the same environment as the simulations. They read the original plans and recompute fresh samples. The reference records live in `tests/replay/`. No external archive is needed.
 
-The main memory data combine several campaigns, including reuses of earlier standard draws and schedule extensions. The unified runner applies the final policies and arm sizes. It does not promise identical bit streams for those historical campaigns. The independent H confirmation is kept separate from the original run. For S at d = 9, T = 5, p = 0.3%, only observable marginals and the X/Z overlap were retained. The analysis reproduces the conservative variance bound described in the supplement. It does not infer an unobserved joint histogram. The first circuit group's compact counts, resources and plan are available even though its individual checkpoints were not retained in this archive.
+```sh
+python check_replay.py memory --workers 4
+python check_replay.py clifford --workers 4
+python check_replay.py hadamard
+python check_replay.py hadamard_repeat
+python check_replay.py phase_followup
+python check_replay.py gap --workers 4
+python check_replay.py circuits --group p03_d57
+python check_replay.py circuits --group remaining
+```
 
-The evidence archive's `audit.py` compares retained batches and reports against this checkout. No new random draws are needed for that audit. Changes to gate order, post-selection policies, terminations or sample counts define a different experiment.
+On Linux x86-64, `python check_replay.py all` runs all checks sequentially with one worker by default. The larger circuit models need several GiB per process. Increase the worker count only if enough memory is available. Each invocation creates a directory under `build/replay/`. A failed comparison returns a nonzero exit status. The checks cover each setting with selected batches. A production sweep with `--full` is much more expensive.
+
+| Study | Reference sample | What must agree |
+|---|---|---|
+| Memory | 367 checkpoints across 117 main, five alternative and 58 lower-noise configurations | Accepted shots, X and Z failures and their intersection, sum, squared sum and maximum of preparation counts |
+| S and CNOT | First confirmation block for all 90 distinct arms, plus two separately identified S scouting blocks | Full failure histogram, cost moments and stream digest |
+| H and follow-ups | 21 H blocks, two independent repeat blocks and one paired S block | Full records including the paired outcomes and costs. H arms that reuse memory draws are covered by the memory check |
+| Gap | 162 first blocks in 72 settings, including 45 feasible whole-segment comparisons and their references | Draw counts, job signatures and SHA-256 digests of the result arrays, excluding CPU time |
+| Algorithms | 68 and 238 arm records across 20 and 70 settings respectively | All nonempty arms of the first job for circuit index zero at each setting. The check compares every simulation field including failure masks, joint outputs where applicable, seed and cost moments |
+
+For algorithms, the first job for each setting is identified by the suffix `_0000`. The production unit is 2,048 draws. Shortened jobs have different scheduling metadata. Their checksums are verified before comparing the simulation fields. The two campaigns share circuit key 3084457171 and sampling master seed 3045599843. Statistical summaries of random circuits use the full 40-circuit ensembles.
+
+### Memory stream selection
+
+`experiments/memory/replay.json` maps each reported configuration to the original schedule and separate random streams for the selected and standard arms. It records restarts as pairs of the starting block and the new seed. The historical reference often comes from a different campaign than the selected arm. The index starts at zero within each extension. The released runner resolves those indices from a continuous block number. It also preserves the original region order and the few cutoffs that differ from the final grid.
+
+A production block contains 25,000 shots. Some saved checkpoints aggregate four consecutive blocks. In `tests/replay/memory.json` each row contains T, smaller distance, rate **per mille**, series, arm, first block, seven integer values and a provenance label. The integers are n, X, Z, both, sum of preparations, sum of squared preparations and maximum preparations. The CLI accepts rates in **percent**.
+
+```sh
+python simulate.py memory --layers 4 --distance 5 --p 0.3 --shots 25000
+python simulate.py memory --layers 8 --distance 9 --p 0.3 --variant Base --shots 25000
+python simulate.py memory --layers 12 --distance 7 --p 0.3 --variant Prior --shots 25000
+python simulate.py memory --layers 6 --distance 7 --p 0.4 --start-block 40 --shots 25000
+```
+
+The first command gives two X failures and six Z failures in the standard arm. The last command starts at the first extension of a reused standard arm. The original records for both six-layer extensions are in `tests/replay/depth_extensions.jsonl`. `Prior` applies to T = 8 at d = 7 or 9 and T = 12 or 16 at d = 7. `Base` applies to T = 8 at d = 9. All five variants use 0.3%.
+
+For an exact comparison keep the original block size, seeds, draw order, policies and pinned numerical libraries. A shortened final block changes the random draws. Use `--seed` for an independent experiment. The S/CNOT confirmation runner defaults to master seed 1467226073 and draws five 5,000-shot slices per block. The H, gap and circuit campaigns carry their own frozen inputs. Results can depend on the CPU instruction set and compiled libraries. Wall-clock times vary by host.
+
+### Checking the Zenodo archives
+
+Unpack the source, `RHG_evidence.zip` and `RHG_recovered_batches.zip` side by side. From the source directory run
+
+```sh
+python ../RHG_evidence/audit.py .
+python verify_recovered.py ../RHG_recovered_batches
+```
+
+The second archive supplements the first. It supplies all 14,192 production blocks for S at d = 9, T = 5, p = 0.3% and all 88,339 batches for the reported earlier algorithm runs. Its verification checks the two S histograms, the circuit seeds and all 2,150 count and preparation rows for those algorithm runs. References to missing checkpoints in the first archive describe its original scope.
+
+The S mean reduction is 46.1125%. The figure and tables retain the manuscript's conservative 95% interval of [44.0556%, 48.0938%]. Using the recovered joint histogram in `data/S_d9_p3_T5_histogram.json` gives [44.2988%, 47.8671%]. The plotting code checks that the conservative variance bounds the observed variance. The two scouting blocks are excluded from the estimate.

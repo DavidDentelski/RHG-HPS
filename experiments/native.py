@@ -2,11 +2,12 @@
 
 import json
 import os
-from pathlib import Path
 import shutil
-import zipfile
 import subprocess
 import sys
+import zipfile
+from pathlib import Path
+
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,7 +34,7 @@ def run(*args):
     subprocess.run([sys.executable, "-B", "-u", *args], check=True)
 
 
-def circuits(group, full, index):
+def build_circuits(group):
     build("xor.cpp", "xor.so", "c++17")
     if group == "remaining":
         lib = Path(np.__file__).parent
@@ -51,6 +52,9 @@ def circuits(group, full, index):
             ],
         )
         os.environ["RHG_VERIFIED_TABLES"] = str(Path.cwd())
+
+
+def circuits(group, full, index):
     import worker
 
     plan = json.loads((ROOT / "data/circuits" / group / "plan.json").read_bytes())
@@ -100,26 +104,43 @@ def main():
     shutil.copytree(orig, work)
     os.chdir(work)
     sys.path.insert(0, str(work))
+    audit = mode == "audit"
     if study.startswith("circuits/"):
         with zipfile.ZipFile(orig.parent / "gate_orders.zip") as archive:
             (work / "out").mkdir(exist_ok=True)
             for name in archive.namelist():
                 (work / "out" / Path(name).name).write_bytes(archive.read(name))
+        build_circuits(orig.name)
+        if audit:
+            count = "70" if orig.name == "remaining" else "20"
+            run(
+                str(ROOT / "experiments/audit_circuits.py"),
+                orig.name,
+                str(work),
+                "0",
+                count,
+                workers,
+            )
+            return
         circuits(orig.name, full, None if index == "all" else int(index))
     elif study == "gap":
         build("joint.cpp", "backend.so", extra=["-march=x86-64-v3"])
-        run("confirm.py", "--confirm" if full else "--smoke")
+        if not audit:
+            run("confirm.py", "--confirm" if full else "--smoke")
     elif study in ("hadamard", "hadamard_repeat", "phase_followup"):
         build("draw.cpp", "draw.so", extra=["-march=x86-64-v3"])
-        if study == "phase_followup":
-            run("six.py", "--confirm" if full else "--test")
-        else:
-            run("validate.py", "--smoke")
-            run("run.py", "--smoke")
-            if full:
-                run("run.py", "--confirm")
-    else:
+        if not audit:
+            if study == "phase_followup":
+                run("six.py", "--confirm" if full else "--test")
+            else:
+                run("validate.py", "--smoke")
+                run("run.py", "--smoke")
+                if full:
+                    run("run.py", "--confirm")
+    elif study != "clifford" or not audit:
         raise ValueError(study)
+    if audit:
+        run(str(ROOT / "experiments/audit_native.py"), study, str(work), workers)
 
 
 if __name__ == "__main__":

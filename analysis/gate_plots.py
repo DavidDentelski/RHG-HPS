@@ -96,6 +96,7 @@ def data():
     from gate_data import h_reports
 
     hist = json.loads((HERE / "clifford_histograms.json").read_bytes())
+    hist["S_d9_p3_T5"] = json.loads((HERE / "S_d9_p3_T5_histogram.json").read_bytes())
     grid, repeat = h_reports()
     for cell, case in {**grid["main"], **repeat["main"]}.items():
         hist[cell] = {"standard": case["standard"]["hist"]}
@@ -113,25 +114,22 @@ def data():
             n = r[arm + "_draws"]
             flips = [v[arm + "_flips"] for v in products]
             total = sum(flips)
+            h = hist[cell][
+                "standard" if arm == "std" else "fixed" if policy == "fixed" else "ps"
+            ]
+            assert sum(h) == n
+            assert sorted(flips) == sorted(
+                sum(count for i, count in enumerate(h) if i & (1 << j))
+                for j in range(len(products))
+            )
+            second = sum(i.bit_count() ** 2 * count for i, count in enumerate(h))
             if cell == "S_d9_p3_T5":
-                # No joint histogram. X and Z are disjoint here. For a
-                # conservative upper bound let both sets coincide with Y.
+                # Retain the conservative interval used in the manuscript.
+                # The recovered histogram verifies the bound independently.
                 assert int(r[arm + "_affected"]) == flips[0] + flips[1] <= flips[2]
-                second = total + 2 * (flips[0] + flips[1])
-            else:
-                h = hist[cell][
-                    "standard"
-                    if arm == "std"
-                    else "fixed"
-                    if policy == "fixed"
-                    else "ps"
-                ]
-                assert sum(h) == n
-                assert sorted(flips) == sorted(
-                    sum(count for i, count in enumerate(h) if i & (1 << j))
-                    for j in range(len(products))
-                )
-                second = sum(i.bit_count() ** 2 * count for i, count in enumerate(h))
+                bound = total + 2 * (flips[0] + flips[1])
+                assert second <= bound
+                second = bound
             return total / (n * len(products)), (n * second / total**2 - 1) / (n - 1)
 
         x, s = moments("ps")
