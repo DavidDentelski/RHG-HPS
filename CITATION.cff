@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this software or data."
+title: "Hierarchical post-selection of resource states for the RHG lattice"
+authors:
+  - family-names: Dentelski
+    given-names: David
+type: software
+repository-code: "https://github.com/DavidDentelski/RHG-HPS"
