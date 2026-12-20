@@ -1,4 +1,12 @@
-import json, csv, io
+"""Combine five-qubit random-circuit ensembles with the 18 direct Tsim tests."""
+import csv
+import io
+import json
+from collections import Counter, defaultdict
+from math import exp, sqrt
+from statistics import fmean, stdev
+
+from tsim_data import aggregate
 from output import DATA
 
 
@@ -22,14 +30,14 @@ def read_report(name):
 
 a = read_report("p03_d57")
 new = read_report("remaining")
-from collections import Counter, defaultdict
-from math import exp, sqrt
-from statistics import fmean, stdev
 
 parent = json.loads(a["plan.json"])
-valid = lambda j: (
-    j["study"] in ["inject", "teleport"] or j["study"] == "random" and j["w"] == 5
-)
+
+
+def valid(j):
+    return j["study"] == "random" and j["w"] == 5
+
+
 source = {
     j["id"]: j
     for block in (a, new)
@@ -72,7 +80,7 @@ for data, total in [(a, 1428), (new, 2502)]:
             continue
         j = jobs[k]
         g = (
-            j["mode"] if j["study"] == "random" else j["study"],
+            j["mode"],
             j["rate"],
             j["d"],
             j["L"],
@@ -82,13 +90,13 @@ for data, total in [(a, 1428), (new, 2502)]:
         if u == "union" and j["rank"] == 1:
             X[g][k, "single"] = X[g][k, u]
     for r in rows(data, "contrasts.csv"):
-        if r["width"] not in ["2", "5"]:
+        if r["study"] != "random" or r["width"] != "5":
             continue
         u, v = r["arm"], r["reference"]
         if "single" in (u, v) and (u, v) != ("union", "single"):
             continue
         g = (
-            r["mode"] if r["study"] == "random" else r["study"],
+            r["mode"],
             int(r["p_per_mille"]),
             int(r["d"]),
             int(r["layers"]),
@@ -96,7 +104,7 @@ for data, total in [(a, 1428), (new, 2502)]:
         u0 = "C" if u == "union" else u
         assert u0 + v not in G[g]
         keys = sorted(k for k, x in X[g] if x == "A")
-        assert len(keys) == int(r["circuits"]) == (40 if r["study"] == "random" else 1)
+        assert len(keys) == int(r["circuits"]) == 40
         y, z = [
             [
                 X[g][k, t]
@@ -106,16 +114,7 @@ for data, total in [(a, 1428), (new, 2502)]:
             for t in (u, v)
         ]
         m, b = fmean(y), fmean(z)
-        if len(keys) == 40:
-            width = (
-                2.02269092003676
-                * stdev([x / m - w / b for x, w in zip(y, z)])
-                / sqrt(40)
-            )
-        else:
-            width = 1.959964 * sqrt(
-                (1 / m - 1) / n[keys[0], u] + (1 / b - 1) / n[keys[0], v]
-            )
+        width = 2.02269092003676 * stdev([x / m - w / b for x, w in zip(y, z)]) / sqrt(40)
         for f, i in [("reduction_pct", 0), ("lo95", width), ("hi95", -width)]:
             assert abs(float(r[f]) - 100 * (1 - m / b * exp(i))) < 1e-6
         flags = Counter("w" if x < w else "l" if x > w else "t" for x, w in zip(y, z))
@@ -126,6 +125,28 @@ for data, total in [(a, 1428), (new, 2502)]:
             m,
             b,
         ]
+
+# The legacy campaign reports supply only the random Clifford circuits.
+# Every supplied-state statistic below is computed from Tsim job records.
+fixed = aggregate()
+for (k, arm), r in fixed.items():
+    study, _, _, _, ds, rate, _ = k.split("_")
+    g = (study, int(rate[1:]), int(ds[1:]), 0)
+    assert (k, arm) not in C
+    X[g][k, arm] = r["fail"]
+    n[k, arm] = r["n"]
+    C[k, arm] = [100 * r["mean"] / r["budget"], 100 * r["peak"] / r["cap"]]
+    if arm != "A":
+        continue
+    for u, v in ("BA", "CA", "CB"):
+        left, right = fixed[k, u], fixed[k, v]
+        fa, na = left["fail"], left["n"]
+        fb, nb = right["fail"], right["n"]
+        m, b = fa / na, fb / nb
+        width = 1.959964 * sqrt(1 / fa - 1 / na + 1 / fb - 1 / nb)
+        interval = [100 * (1 - m / b * exp(t)) for t in (0, width, -width)]
+        G[g][u + v] = interval + [int(m < b), int(m == b), int(m > b), m, b]
+
 assert (
     seen == set(source)
     and len(C) == len(n)

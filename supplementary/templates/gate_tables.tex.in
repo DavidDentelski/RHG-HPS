@@ -359,7 +359,7 @@ Gate & Distance & Test & Failures & Endpoint\\\midrule
 @@S31@@
 @@S31@@
 \bottomrule\end{tabular*}\par\endgroup
-\par\smallskip\noindent For $S$ at $9\to11$, the interval for the mean uses a conservative bound on joint failures (Appendix~D).
+
 \par\medskip\noindent\textbf{Independent Hadamard confirmation.}
 The $5\to7$ Hadamard entries above use 320 million fresh draws per arm. In the initial 33.925 million draws per arm,
 the HPS and standard failure counts were $11{,}476/8{,}393$ for $X\to Z$ and $2{,}392/5{,}674$ for $Z\to X$.

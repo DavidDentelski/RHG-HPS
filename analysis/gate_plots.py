@@ -123,13 +123,6 @@ def data():
                 for j in range(len(products))
             )
             second = sum(i.bit_count() ** 2 * count for i, count in enumerate(h))
-            if cell == "S_d9_p3_T5":
-                # Retain the conservative interval used in the manuscript.
-                # The recovered histogram verifies the bound independently.
-                assert int(r[arm + "_affected"]) == flips[0] + flips[1] <= flips[2]
-                bound = total + 2 * (flips[0] + flips[1])
-                assert second <= bound
-                second = bound
             return total / (n * len(products)), (n * second / total**2 - 1) / (n - 1)
 
         x, s = moments("ps")

@@ -29,13 +29,10 @@ The total variation identity in Appendix~E of the paper holds for the underlying
 If selection or decoding biased the ideal random outcomes within the allowed set, the failure probability would in general give only a lower bound on the total variation distance.
 
 \medskip\noindent\textbf{Injection and teleportation.}
-Both tests use an interpatch gate on the fifth layer.
-For injection the input is $T^\dagger\ket{+}\otimes T\ket{+}$.
-In the local frames, $ZX,XZ,YZ$ propagate to $IX,XI,YI$, respectively, giving the flag and the two possible readouts.
-For teleportation, $XI,ZX$ propagate to $XZ,IX$, respectively.
-We sample the corrected outcome conditional on the joint pattern of residual sign errors.
-We verify the conditional probabilities against ideal state vectors for all eight injection patterns and all four teleportation patterns.
-
+We simulate both nine-layer circuits with Tsim (bloqade-tsim 1.1.0). The interpatch gate acts in layer five. The supplied states and exterior operations are ideal and excluded from the budget.
+Tsim samples the standard circuit noise directly. For HPS we supply the physical Pauli faults of the accepted assembly, including faults at irreversible joins, through Tsim's compiled noise map. Tsim samples the detectors and readout in both cases. We decode with correlated MWPM.
+For injection, the input is $T^\dagger\ket{+}\otimes T\ket{+}$. The corrected flag selects the signed $X$ or $Y$ readout. For teleportation, we apply the bit correction before the ideal $T^\dagger$ and account for the phase correction in the final $X$ readout.
+We choose one of the two settings uniformly before each trial and retain it if it agrees with the decoded choice. Each fault history has match probability $1/2$. This implements feed-forward in simulation and incurs no physical retry.
 \medskip\noindent\textbf{Confidence intervals.}
 For each random-circuit setting we use the same $N=40$ circuit identities in each arm and independent noise draws. If $u_i,v_i$ are the observed failure fractions for circuit $i$, we estimate $r=\bar u/\bar v$ and use the interval in Supplementary Sec.~\ref{app:stats} with log half-width
 \begin{equation}
@@ -44,7 +41,7 @@ For each random-circuit setting we use the same $N=40$ circuit identities in eac
 \end{equation}
 Here $\operatorname{sd}$ is the sample standard deviation. Pairing by circuit accounts for variation in difficulty shared by the two arms. For the two supplied-state circuits we use independent binomial samples with $w=1.96\sqrt{\sum_j(1/F_j-1/n_j)}$, where $F_j$ of the $n_j$ draws in arm $j$ fail. We form direct policy intervals from the two selected arms, without comparing their separate intervals against the shared standard.
 
-We fixed the sample sizes before the reported runs, increasing the design estimates by 30\% and rounding up to batches of 2,048 draws. The five-qubit and supplied-state data comprise $788{,}219{,}904$ accepted draws including the secondary allocation, counting shared draws once. Both sides of the pointwise 95\% interval fall within five percentage points of the estimate for all 180 comparisons against the standard and 85 of the 90 direct comparisons. There is no adjustment for multiple comparisons. Circuit reuse across rates, distances and readouts makes the settings dependent.
+We fixed the sample sizes before the reported runs, increasing the design estimates by 30\% and rounding up to multiples of 2,048 draws. The five-qubit and supplied-state data comprise $788{,}219{,}904$ accepted draws including the secondary allocation, counting shared draws once. Both sides of the pointwise 95\% interval fall within five percentage points of the estimate for all 180 comparisons against the standard and 85 of the 90 direct comparisons. There is no adjustment for multiple comparisons. Circuit reuse across rates, distances and readouts makes the settings dependent.
 
 \clearpage
 \hypertarget{algorithm-record}{}
@@ -335,3 +332,4 @@ $p$ & Pair & $L$ & Target (lower / equal / higher) & Joint (lower / equal / high
 @@S41@@
 \bottomrule\end{tabular*}\par\endgroup
 \medskip\noindent For the target the totals are 1,437 lower, one equal and two higher. For the joint readout they are 1,388 lower, nine equal and 43 higher. Across the same 2,880 circuit and readout comparisons, both policies give lower observed error rates than the larger code in every case. The reuse of circuits across settings precludes interpreting these as 2,880 independent trials.
+\clearpage

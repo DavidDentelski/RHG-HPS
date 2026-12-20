@@ -26,6 +26,8 @@ To generate a single figure, run `python reproduce.py --figure 6`, replacing 6 w
 
 For a first comparison, run `python simulate.py memory --layers 4 --distance 5 --p 0.3 --shots 25000`. The standard memory should give two X failures and six Z failures. For a broader check, `python check_replay.py memory --workers 4` compares 367 archived checkpoints spanning every reported memory setting.
 
+For Fig. 9, run `python analysis/tsim_data.py` to verify the 410 recorded Tsim jobs offline. For an exact simulation replay, use the separate Linux environment and `replay_tsim.py` commands in the [simulation guide](SIMULATIONS.md).
+
 The [simulation guide](SIMULATIONS.md) gives commands for all experiment families, including full runs, independent replications and the two Zenodo evidence archives. The selected-batch checks compare exact integer results. They do not rerun the full production sample.
 
 ## Figure index
@@ -40,7 +42,7 @@ The [simulation guide](SIMULATIONS.md) gives commands for all experiment familie
 | 6 | gate_means.pdf | Mean error across all tested products | gate_plots.py |
 | 7 | gate_products_3.pdf | Clifford products at 0.3% | gate_plots.py |
 | 8 | algorithm_random.pdf | Five-qubit random Clifford circuits | algorithm_plots.py |
-| 9 | algorithm_magic.pdf | Injection and teleportation | algorithm_plots.py |
+| 9 | algorithm_magic.pdf | Injection and teleportation with Tsim | algorithm_plots.py |
 | 10 | low_noise.pdf | Memory at lower noise | low_noise.py |
 | 11 | assembly.pdf | Spatial assembly | assembly.py |
 | 12 | comparison.pdf | Memory comparisons | plots.py |
@@ -59,10 +61,10 @@ The [simulation guide](SIMULATIONS.md) gives commands for all experiment familie
 | S3–S6 | `data/measurements.csv`, including the five schedule variants |
 | S7–S13 | Memory counts above, `data/low_noise_d5.csv` and the three `data/low_p_*/` reports |
 | S14–S19 | `data/gap_confirmation_v1/` including the separate CPU benchmark |
-| S20–S31 | `data/gate_measurements.csv`, `gate_all_means.csv`, `clifford_histograms.json` and final H records |
+| S20–S31 | `data/gate_measurements.csv`, `gate_all_means.csv`, `clifford_histograms.json`, `S_d9_p3_T5_histogram.json` and final H records |
 | S32–S34 | `data/h_memory_v1/` and the S case of `data/clifford_six_confirmation/` |
-| S35–S41 | `data/circuits/p03_d57/` and `data/circuits/remaining/` |
+| S35–S41 | `data/circuits/` for five-qubit random circuits and `data/tsim/` for injection and teleportation |
 
 `reference.json` stores SHA-256 checksums of the released inputs, the 16 manuscript PDFs and each table's numerical rows with whitespace normalized. The reference values are independent of the generated files. After a full build, `verify.py` checks the inputs, all 963 rows and all 16 exact PDFs. A different renderer can change a PDF's bytes. Use `--allow-pdf-differences` only to diagnose that case and inspect the reported figures separately.
 
-The companion evidence archive contains the retained simulation batches, timing code and an audit script. It is optional for rebuilding the figures and tables. See [the simulation guide](SIMULATIONS.md) for sampling, seed conventions and limits on exact replay.
+The companion evidence archives contain the retained simulation batches, timing code and an audit script. They are optional for rebuilding the figures and tables. See [the simulation guide](SIMULATIONS.md) for sampling, seed conventions and limits on exact replay.

@@ -1,4 +1,4 @@
-"""Shared paper style. Quantities are reconstructed from the two completed reports."""
+"""Shared paper style. Quantities are reconstructed from random-circuit reports and Tsim batches."""
 
 from algorithm_data import G, C, X, n
 from plots import series, ink, plt, savefig, setup

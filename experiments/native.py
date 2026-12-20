@@ -62,8 +62,7 @@ def circuits(group, full, index):
     jobs = [
         s
         for s in plan["jobs"]
-        if s["study"] in ("inject", "teleport")
-        or (s["study"] == "random" and s["w"] == 5)
+        if s["study"] == "random" and s["w"] == 5
     ]
     plan["jobs"] = jobs
     plan["totals"]["draws"] = sum(sum(j["shots"].values()) for j in jobs)

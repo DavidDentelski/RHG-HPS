@@ -34,7 +34,30 @@ python simulate.py circuits --group remaining
 
 Append `--full` only when intending to run the production plan. Without it these commands perform small checks. The H check covers all 18 main settings and five paired follow-ups. The repeat covers the independent d = 5, T = 5, 0.3% H comparison. The phase follow-up supplies the sixth paired comparison. For gap tests, the frozen score data are in `experiments/gap/frozen.zip`. The CPU timing study is separate and its runtime depends on the host. Instructions are in the evidence archive.
 
-The circuit groups form one data set. The first group supplies earlier 0.3% results for the two smaller distance pairs. The second supplies the remaining jobs. The two sampler versions preserve the original random streams. Gate order is shared in `experiments/circuits/gate_orders.zip`. The runner keeps the two magic-state protocols and five-qubit random circuits. To run a specific job, pass `--job N` with a zero-based index in the corresponding plan after that filter. Each short job samples one block per nonempty arm. The full group without an index also rebuilds its reports. Full jobs run sequentially on a local host.
+The two circuit groups cover the five-qubit random Clifford circuits. The first group supplies 0.3% results for the two smaller distance pairs and the second supplies all other settings. Gate order is shared in `experiments/circuits/gate_orders.zip`. To run one job, pass `--job N` with a zero-based index after filtering to five-qubit random circuits. Short jobs sample one block per nonempty arm. Full groups rebuild their reports sequentially on a local host.
+
+## Injection and teleportation with Tsim (Fig. 9 and Tables S35–S40)
+
+The 18 supplied-state comparisons use Tsim for every quantum outcome. For the published values, run `python analysis/tsim_data.py` to validate the batches, then `python reproduce.py --figure 9` and `python reproduce.py --tables`. Those steps use the base environment and need no Tsim installation.
+
+For a physical replay use a separate Linux x86-64 environment with Python 3.12, g++ and assertions enabled. The interface uses the compiled channel map of bloqade-tsim 1.1.0. Keep the pinned versions.
+
+```sh
+python3.12 -m venv .venv-tsim
+. .venv-tsim/bin/activate
+python -m pip install -r experiments/tsim/requirements-lock.txt
+python replay_tsim.py --list
+python replay_tsim.py --job inject_transfer_w2_L00_d5_p5_000_local
+python replay_tsim.py --job teleport_transfer_w2_L00_d5_p5_000_local
+python replay_tsim.py --job inject_transfer_w2_L00_d5_p3_000_0000
+```
+
+A job runs A (standard), B (ordinary HPS) and C (observable-aware HPS) in order and checks every recorded field. Timing and peak process memory vary by host and are excluded. The injected d = 5, 0.5% example has 2,584, 6,702 and 6,739 failures. Use `--smoke` for ideal-circuit checks and 2,048 retained samples per arm across the grid. These short runs test the interface and do not reproduce the full-sample statistics. Use `--all` for all 410 full jobs (311,562,240 retained draws), a long CPU run. The default is one process at a time. Set `--workers N` according to available CPU and memory. Each invocation writes a new directory under `build/runs/`.
+
+* `data/tsim/plan.json` fixes the quotas and seeds. The two local jobs at d = 5 and 0.5% use master 750196232. The other 408 jobs use the first eight SHA-256 bytes of the string `4525016027208003368-<job ID>` as a big-endian integer. Each job derives independent streams for setting choices, physical faults and Tsim sampling. B and C consume successive draws of shared quantum samplers. Replaying C requires running B first.
+* `data/tsim/batches.jsonl` contains one record per job and arm. The two branch counts are `matching` and their failures are `wrong`. The sums of preparations and squared preparations are `paid` and `paid2`. The audit rederives all 4,510 stream seeds, checks quotas and budgets, and aggregates before forming ratios. Rates in the plan are per mille. The denominator is the retained count `n`, not the proposal count `generated`.
+* The runner uses the shared assembly code in `experiments/circuits/remaining/` and both groups' original circuit specifications and resource targets. Tsim samples standard circuit noise directly. For HPS, `bridge.py` maps the accepted physical faults to the compiled Tsim circuit and checks detector agreement shot by shot. Tsim samples both detectors and final outcomes. Correlated matching supplies the correction. A uniformly chosen setting matches the decoded choice with probability one half for each physical history. Matching implements feed-forward in the simulator and never triggers an assembly retry.
+* Earlier injection and teleportation counts in `data/circuits/` and the historical replay fixtures are retained for auditing those campaigns. Their outcome counts are excluded from the figures and tables. Only five-qubit random-circuit results come from those reports.
 
 ## Exact replay of selected production batches
 
@@ -51,7 +74,7 @@ python check_replay.py circuits --group p03_d57
 python check_replay.py circuits --group remaining
 ```
 
-On Linux x86-64, `python check_replay.py all` runs all checks sequentially with one worker by default. The larger circuit models need several GiB per process. Increase the worker count only if enough memory is available. Each invocation creates a directory under `build/replay/`. A failed comparison returns a nonzero exit status. The checks cover each setting with selected batches. A production sweep with `--full` is much more expensive.
+On Linux x86-64, `python check_replay.py all` runs the historical checks below sequentially with one worker by default. The larger circuit models need several GiB per process. Increase the worker count only if enough memory is available. Each invocation creates a directory under `build/replay/`. A failed comparison returns a nonzero exit status. Run the separate Tsim checks above for the final injection and teleportation results. A production sweep with `--full` is much more expensive.
 
 | Study | Reference sample | What must agree |
 |---|---|---|
@@ -59,7 +82,7 @@ On Linux x86-64, `python check_replay.py all` runs all checks sequentially with 
 | S and CNOT | First confirmation block for all 90 distinct arms, plus two separately identified S scouting blocks | Full failure histogram, cost moments and stream digest |
 | H and follow-ups | 21 H blocks, two independent repeat blocks and one paired S block | Full records including the paired outcomes and costs. H arms that reuse memory draws are covered by the memory check |
 | Gap | 162 first blocks in 72 settings, including 45 feasible whole-segment comparisons and their references | Draw counts, job signatures and SHA-256 digests of the result arrays, excluding CPU time |
-| Algorithms | 68 and 238 arm records across 20 and 70 settings respectively | All nonempty arms of the first job for circuit index zero at each setting. The check compares every simulation field including failure masks, joint outputs where applicable, seed and cost moments |
+| Historical circuit campaigns | 68 and 238 arm records across 20 and 70 settings respectively | All nonempty arms of the first job for circuit index zero at each setting. The check compares every simulation field including failure masks, joint outputs where applicable, seed and cost moments |
 
 For algorithms, the first job for each setting is identified by the suffix `_0000`. The production unit is 2,048 draws. Shortened jobs have different scheduling metadata. Their checksums are verified before comparing the simulation fields. The two campaigns share circuit key 3084457171 and sampling master seed 3045599843. Statistical summaries of random circuits use the full 40-circuit ensembles.
 
@@ -89,6 +112,6 @@ python ../RHG_evidence/audit.py .
 python verify_recovered.py ../RHG_recovered_batches
 ```
 
-The second archive supplements the first. It supplies all 14,192 production blocks for S at d = 9, T = 5, p = 0.3% and all 88,339 batches for the reported earlier algorithm runs. Its verification checks the two S histograms, the circuit seeds and all 2,150 count and preparation rows for those algorithm runs. References to missing checkpoints in the first archive describe its original scope.
+The first archive includes copies of the Tsim job plan and records and checks them against the source files. The second contains all 14,192 production blocks for S at d = 9, T = 5, p = 0.3% and 88,339 batches from the earlier circuit campaign. Its audit checks both S histograms, circuit seeds and all 2,150 original count and preparation rows. Only the random circuits from that campaign enter the published algorithm tables.
 
-The S mean reduction is 46.1125%. The figure and tables retain the manuscript's conservative 95% interval of [44.0556%, 48.0938%]. Using the recovered joint histogram in `data/S_d9_p3_T5_histogram.json` gives [44.2988%, 47.8671%]. The plotting code checks that the conservative variance bounds the observed variance. The two scouting blocks are excluded from the estimate.
+The S mean reduction is 46.1125%. Figure 6 and Table S30 use the joint failure histogram in `data/S_d9_p3_T5_histogram.json` to obtain the 95% interval [44.2988%, 47.8671%]. The two scouting blocks are excluded.

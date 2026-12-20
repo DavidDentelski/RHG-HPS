@@ -59,7 +59,7 @@ We track both the sum and the sum of squares of preparations to estimate a 95\% 
 \hyperlink{algorithm-record}{Logical circuits (S35--S40)}\quad
 \hyperlink{algorithm-secondary}{Joint readout (S41)}
 \par\medskip
-\noindent\hypertarget{caps}{}\textbf{Table S1. Temporal boundaries.} Ideal exterior layers for the two memory tests in Appendix~A. Noisy layers run from $0$ through $T-1$ in both arms. Gate and circuit tests use the odd-duration row in each patch's local frame, with the $X_L$ extension also used for $Y_L$ (Appendix~D).
+\noindent\hypertarget{caps}{}\textbf{Table S1. Temporal boundaries.} Ideal exterior layers for the two memory tests in Appendix~A. Noisy layers run from $0$ through $T-1$ in both arms. Clifford decoder projections use the odd-duration row in each patch's local frame, with the $X_L$ extension also used for $Y_L$ (Appendix~D). For the supplied-state tests, see \hyperlink{circuit-sampling}{the simulation methods}.
 \begin{center}
 \begin{tabular}{ccc}
 \toprule
